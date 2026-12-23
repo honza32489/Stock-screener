@@ -26,7 +26,7 @@ Usage:
 # =============================================================================
 MIN_MARKET_CAP = 500e6          # USD
 PE_MIN, PE_MAX = 0.0, 15.0      # trailing P/E must satisfy PE_MIN < P/E <= PE_MAX
-PB_MAX = 2.0                    # Price / Book  <  PB_MAX
+PB_MAX = 3.0                    # Price / Book  <  PB_MAX
 EV_EBITDA_MAX = 10.0            # 0 < EV/EBITDA < EV_EBITDA_MAX (EBITDA must be positive)
 FCF_YIELD_MIN = 0.06            # FCF / market cap  >  FCF_YIELD_MIN
 DE_MAX = 1.0                    # Total debt / equity  <  DE_MAX
