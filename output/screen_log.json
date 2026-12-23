@@ -1,10 +1,10 @@
 {
-  "run_timestamp": "2026-12-23T21:41:43",
+  "run_timestamp": "2026-12-23T22:14:50",
   "thresholds": {
     "MIN_MARKET_CAP": 500000000.0,
     "PE_MIN": 0.0,
     "PE_MAX": 15.0,
-    "PB_MAX": 2.0,
+    "PB_MAX": 3.0,
     "EV_EBITDA_MAX": 10.0,
     "FCF_YIELD_MIN": 0.06,
     "DE_MAX": 1.0,
@@ -34,7 +34,7 @@
   "prices_found": 500,
   "fail_counts_by_filter": {
     "current_ratio": 1244,
-    "pb": 298,
+    "pb": 225,
     "ev_ebitda": 179,
     "fcf_yield": 184,
     "pe": 213,
@@ -44,6 +44,6 @@
     "revenue_not_declining": 749,
     "market_cap": 111
   },
-  "passers": 13,
-  "unverifiable_NA": 85
+  "passers": 22,
+  "unverifiable_NA": 108
 }

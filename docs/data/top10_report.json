@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-23T21:46:09Z",
+  "last_updated": "2026-12-23T22:17:48Z",
   "generator": {
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
@@ -10,15 +10,15 @@
     "nyse_nasdaq_listings": 7539,
     "unique_companies": 5997,
     "companies_screened_with_xbrl": 3495,
-    "passed_all_filters": 13,
+    "passed_all_filters": 22,
     "analyzed_count": 10,
-    "excluded_unverifiable_na": 85,
+    "excluded_unverifiable_na": 108,
     "sec_facts_asof": "2026-12-23",
     "thresholds": {
       "MIN_MARKET_CAP": 500000000.0,
       "PE_MIN": 0.0,
       "PE_MAX": 15.0,
-      "PB_MAX": 2.0,
+      "PB_MAX": 3.0,
       "EV_EBITDA_MAX": 10.0,
       "FCF_YIELD_MIN": 0.06,
       "DE_MAX": 1.0,
@@ -31,17 +31,17 @@
     }
   },
   "market_summary": {
-    "headline": "Out of 3,495 Companies Screened, Only 13 Passed Value Filters Amid Rising Trap Risks",
-    "overview": "From a universe of 3,495 US-GAAP XBRL filings, exactly 13 companies successfully passed all 10 stringent value filters. The top 10 analyzed candidates showcase attractive single-digit P/E multiples and robust free cash flow yields, though risk distribution reveals 3 low, 5 medium, and 2 high value-trap ratings driven by cyclical pressures and accounting distortions.",
+    "headline": "Out of 3,495 US stocks screened, only 22 passed all filters, with moderate value-trap risks.",
+    "overview": "From a robust universe of 3,495 companies screened using US-GAAP XBRL data, exactly 22 passed all 10 strict value filters. Among the top 10 analyzed candidates, risk distribution skewed toward medium risk, driven largely by cyclical earnings compression and structural industry headwinds.",
     "risk_breakdown": {
       "Low": 3,
-      "Medium": 5,
-      "High": 2
+      "Medium": 7,
+      "High": 0
     },
     "top_themes": [
-      "Deep valuation discounts in cyclical sectors often mask peak earnings and structural margin compression.",
-      "Select passing firms display pristine balance sheets with zero debt and high cash conversion.",
-      "Accounting distortions, such as one-time asset sales, heavily skew headline trailing P/E metrics."
+      "Ultra-low P/E and EV/EBITDA multiples frequently reflect cyclical peak earnings rather than structural undervaluation",
+      "Pristine balance sheets and high free cash flow yields support several candidates despite sector-specific headwinds",
+      "Medium value-trap risks predominate due to persistent operational resets, macroeconomic sensitivity, and competitive pressures"
     ]
   },
   "stocks": [
@@ -111,24 +111,24 @@
         "price_asof": "2026-12-23"
       },
       "analysis": {
-        "value_trap_risk": "High",
-        "value_trap_justification": "The ultra-low P/E (4.28) and EV/EBITDA (2.57) multiples reflect cyclical peak earnings typical of independent refiners, compounded by multi-year operating margin compression and secular long-term risks facing fossil fuel refining.",
-        "core_thesis": "HF Sinclair Corp operates as an independent petroleum refiner and energy company that screens exceptionally cheap due to cyclical peak refining margins and commodity exposure. Despite generating substantial free cash flow, the market prices the stock at low multiples due to the highly volatile and cyclical nature of the independent refining sector.",
+        "value_trap_risk": "Medium",
+        "value_trap_justification": "The ultra-low P/E and EV/EBITDA multiples reflect peak or cyclical earnings rather than structural undervaluation, underscored by significant multi-year operating margin compression.",
+        "core_thesis": "HF Sinclair Corp operates as an independent petroleum refiner and energy company that screens exceptionally cheap due to strong trailing free cash flow generation and low EV/EBITDA multiples. However, its low valuation is characteristic of the cyclical refining sector, where high earnings can contract rapidly during industry downturns.",
         "bull_case": [
-          "High free cash flow yield of 21.65% backed by strong TTM FCF of $3,271,000,000 and low capex requirements relative to operating cash flow.",
-          "Robust balance sheet featuring a conservative debt-to-equity ratio of 0.2367, $3,333,000,000 in cash and short-term investments, and total debt of $2,774,000,000.",
-          "Active shareholder return program highlighted by a 3-year diluted shares reduction of -0.0795 and consistent dividend payments."
+          "High trailing free cash flow yield of 21.65% supported by robust TTM cash flow from operations of $3,759,000,000.",
+          "Conservative balance sheet with a debt-to-equity ratio of 0.2367 and total debt of $2,774,000,000 against $3,333,000,000 in cash and short-term investments.",
+          "Shareholder-friendly capital allocation evidenced by a 3-year diluted shares reduction of -0.0795 and consistent annual dividends."
         ],
         "bear_case": [
-          "Significant historical operating margin compression, with operating margins dropping from 0.1061 three years ago to 0.0345 in the latest fiscal period.",
-          "Cyclical vulnerability to changing crude discounts, tight product markets, and regulatory compliance pressures such as EPA small refinery exemption petitions and Renewable Fuels Association lawsuits.",
-          "Declining top-line revenue trend, with annual revenue dropping from $38,205,000,000 in 2022 to $26,869,000,000 in 2025."
+          "Material multi-year operating margin compression, dropping from 0.1061 three years ago to 0.0345 in the latest fiscal year.",
+          "Cyclical vulnerability to changing product markets, crude oil discounts, and refining crack spreads.",
+          "Ongoing regulatory and legal risks surrounding EPA small refinery exemption (SRE) petitions and renewable fuel standard compliance obligations."
         ],
         "watch_items": [
-          "Refining margin spreads",
+          "Refining crack spreads",
           "EPA SRE litigation outcomes",
-          "Free cash flow conversion",
-          "Share buyback execution"
+          "Operating margin trends",
+          "Free cash flow conversion"
         ]
       }
     },
@@ -140,9 +140,9 @@
       "sic": "7200",
       "industry": "Services-Personal Services",
       "ranking": {
-        "composite_rank_score": 2.5,
+        "composite_rank_score": 3.5,
         "rank_fcf_yield": 1,
-        "rank_ev_ebitda": 4
+        "rank_ev_ebitda": 6
       },
       "metrics": {
         "price": 17.76,
@@ -199,23 +199,23 @@
       },
       "analysis": {
         "value_trap_risk": "Medium",
-        "value_trap_justification": "While financials show solid operating margin expansion and massive free cash flow conversion, the single-digit P/E and low EV/EBITDA multiples are constrained by secular concerns over AI search disintermediation and top-line growth deceleration.",
-        "core_thesis": "Yelp operates a prominent online local review and advertising platform that screens extraordinarily cheap on trailing earnings and free cash flow metrics. However, the business faces structural headwinds from evolving AI search patterns and intense competition in local advertising markets. Despite strong cash generation and a net cash/low-debt balance sheet, the low valuation reflects skepticism regarding long-term revenue growth and traffic retention.",
+        "value_trap_justification": "While current financials show strong margins, low leverage, and massive free cash flow yields, the persistent structural risk of AI search disruption and traffic erosion keeps the value trap risk at medium.",
+        "core_thesis": "Yelp Inc operates a prominent local review and advertising platform that screens cheaply on multiple metrics due to market skepticism regarding secular AI search headwinds and traffic retention. However, the company generates robust free cash flow, demonstrates improving operating margins, and actively reduces its share count.",
         "bull_case": [
-          "Phenomenal free cash flow yield of 27.18% combined with a low enterprise value of $922.95 million and EV/EBITDA of 3.95x.",
-          "Shareholder-friendly capital return profile highlighted by a 3-year diluted share count reduction of 11.32%.",
-          "Potential upside from the federal antitrust lawsuit filed against Google LLC, targeting alleged local search monopolies."
+          "Exceptional free cash flow generation with a TTM FCF yield of 27.18% and strong conversion from net income.",
+          "Consistent share repurchases reflected in a 3-year diluted shares change of -11.32%.",
+          "Clean balance sheet supported by low debt-to-equity of 0.1116 and a solid current ratio of 1.76."
         ],
         "bear_case": [
-          "Secular threat from AI-driven search models that could divert user traffic and local advertising budgets directly to major tech platforms like Google and Alphabet.",
-          "Vulnerability to shifts in small-to-medium business (SMB) advertising budgets during economic downturns.",
-          "Risk that low multiples reflect terminal value erosion rather than a genuine mispricing."
+          "Secular threat from major AI search engines and aggregators potentially altering local discovery traffic.",
+          "Ongoing antitrust litigation against Google LLC is protracted with a trial date scheduled as late as September 2028.",
+          "Potential vulnerability to macroeconomic advertising budget contractions if small and medium-sized business spending slows."
         ],
         "watch_items": [
           "Google antitrust lawsuit progress",
+          "Advertiser count and retention",
           "AI search traffic impact",
-          "SMB advertising budget trends",
-          "Share repurchase execution"
+          "Free cash flow conversion"
         ]
       }
     },
@@ -227,9 +227,9 @@
       "sic": "8200",
       "industry": "Services-Educational Services",
       "ranking": {
-        "composite_rank_score": 2.5,
-        "rank_fcf_yield": 3,
-        "rank_ev_ebitda": 2
+        "composite_rank_score": 3.5,
+        "rank_fcf_yield": 4,
+        "rank_ev_ebitda": 3
       },
       "metrics": {
         "price": 27.95,
@@ -286,36 +286,381 @@
       },
       "analysis": {
         "value_trap_risk": "Low",
-        "value_trap_justification": "Perdoceo exhibits robust operating metrics with an operating margin expansion from 0.1865 to 0.2317, zero debt, and massive net cash, demonstrating that its cheap valuation is not a trap masking balance-sheet distress.",
-        "core_thesis": "Perdoceo Education Corp operates post-secondary education programs through institutions like American InterContinental University and Colorado Technical University. The company screens cheap with a trailing P/E of 9.54 and an EV/EBITDA of 3.78, bolstered by substantial net cash and strong free cash flow generation.",
+        "value_trap_justification": "The company maintains pristine net-cash liquidity, growing revenues, and rising dividends, mitigating typical balance-sheet and cyclical value-trap risks, though regulatory scrutiny of for-profit education requires ongoing monitoring.",
+        "core_thesis": "Perdoceo Education Corp operates post-secondary educational institutions, offering online and campus-based academic programs through universities like AIU and CTU. The business demonstrates strong fundamentals with zero debt, robust free cash flow, and expanding operating margins, yet screens cheap at 9.54x trailing P/E and an EV/EBITDA of 3.78x due to regulatory headwinds facing for-profit education.",
         "bull_case": [
-          "Prudent capital allocation supported by a $100.0 million stock repurchase program authorized on January 2, 2026.",
-          "Strong balance sheet featuring zero total debt and significant cash and short-term investments of $776,552,000.",
-          "High free cash flow yield of 14.79% backed by $256,190,000 in TTM free cash flow."
+          "Clean balance sheet with zero debt and $776.55 million in cash and short-term investments",
+          "Strong free cash flow generation with an FCF yield of 14.79% supporting a $100 million share repurchase program authorized in January 2026",
+          "Consistent top-line growth and operating margin expansion from 18.65% three years ago to 23.17% in the latest fiscal period"
         ],
         "bear_case": [
-          "Vulnerability to regulatory changes and strict oversight governing for-profit higher education institutions.",
-          "Potential fluctuations in student enrollment trends impacting future revenue and operating margins.",
-          "Historical regulatory and compliance risks inherent to the for-profit education sector."
+          "Secular and regulatory pressures inherent to the for-profit education sector, including compliance and strict Department of Education oversight",
+          "Dependency on student enrollment trends and regulatory changes impacting Title IV federal student financial aid programs",
+          "Potential downside trigger from accreditation challenges or adverse legal and regulatory proceedings common in the sector"
         ],
         "watch_items": [
-          "Regulatory developments",
-          "Student enrollment trends",
-          "Share repurchase execution"
+          "Regulatory and Department of Education compliance",
+          "Student enrollment and retention trends",
+          "Cash deployment and share repurchases"
         ]
       }
     },
     {
       "rank": 4,
+      "ticker": "LULU",
+      "name": "lululemon athletica inc.",
+      "exchange": "Nasdaq",
+      "sic": "2300",
+      "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
+      "ranking": {
+        "composite_rank_score": 4.5,
+        "rank_fcf_yield": 7,
+        "rank_ev_ebitda": 2
+      },
+      "metrics": {
+        "price": 95.47,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 102801615,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-12-02",
+        "market_cap": 9814470310,
+        "yahoo_market_cap": 10302891112,
+        "mcap_gap_vs_yahoo": -0.0474,
+        "enterprise_value": 8654598310,
+        "pe_trailing": 7.53,
+        "pb": 2.08,
+        "ev_ebitda": 3.66,
+        "fcf_yield": 0.133,
+        "debt_to_equity": 0.0,
+        "current_ratio": 2.09,
+        "roe": 0.2826,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.1542,
+        "ttm_revenue": 10871429000,
+        "ttm_net_income": 1302592000,
+        "ttm_ebitda": 2366840000,
+        "ttm_cfo": 1918351000,
+        "ttm_capex": 612938000,
+        "ttm_fcf": 1305413000,
+        "equity": 4715541000,
+        "total_debt": 0,
+        "debt_method": "ShortTermBorrowings",
+        "cash_and_sti": 1159872000,
+        "gross_margin_latest_fy": 0.566,
+        "gross_margin_3y_ago": 0.5539,
+        "operating_margin_latest_fy": 0.1991,
+        "operating_margin_3y_ago": 0.1638,
+        "nonop_share_of_pretax": 0.0177,
+        "gains_share_of_pretax": "N/A",
+        "ttm_gains_tagged": "N/A",
+        "diluted_shares_change_3y": -0.0699,
+        "dps_annual": "N/A",
+        "dividend_cut": "N/A",
+        "ni_annual": "2026-02-01:1579183000; 2025-02-02:1814616000; 2024-01-28:1550190000; 2023-01-29:854800000; 2022-01-30:975322000",
+        "revenue_annual": "2026-02-01:11102600000; 2025-02-02:10588126000; 2024-01-28:9619278000; 2023-01-29:8110518000; 2022-01-30:6256617000",
+        "period_end": "2026-11-01",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-12-08",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/LULU",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/lulu/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      },
+      "analysis": {
+        "value_trap_risk": "Medium",
+        "value_trap_justification": "While valuation metrics are exceptionally low (EV/EBITDA of 3.66x) and the balance sheet is pristine with zero debt, earnings are temporarily flattered by substantial one-off tariff refunds ($219.9 million in the first three quarters of 2026), and the company is navigating a major operational reset.",
+        "core_thesis": "Lululemon Athletica Inc. designs, distributes, and retails athletic apparel and accessories under the lululemon brand, demonstrating high historical profitability and strong cash generation. The stock screens exceptionally cheap on trailing P/E (7.53x) and EV/EBITDA (3.66x) due to a severe market crash of more than 50% in 2026 and concerns over brand execution and a major business reset.",
+        "bull_case": [
+          "Substantial free cash flow yield of 13.3% backed by TTM free cash flow of $1305413000.",
+          "Impeccable balance sheet with zero total debt and $1159872000 in cash and short-term investments.",
+          "Noted institutional backing, including high-profile purchases by prominent value investors like Michael Burry amidst the retail sell-off."
+        ],
+        "bear_case": [
+          "Faces a major operational reset and brand reputation risks following a severe stock price contraction and slowing growth perceptions.",
+          "Earnings are partially supported by one-off items, such as International Emergency Economic Powers Act tariff refunds of $85.5 million and $219.9 million during the third quarter and first three quarters of 2026.",
+          "Pending legal overhangs including an ongoing securities class action (Patel v. Lululemon Athletica Inc., et al.)."
+        ],
+        "watch_items": [
+          "Tariff refund sustainability",
+          "Brand reset execution",
+          "Securities class action progress"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "EOG",
+      "name": "EOG RESOURCES INC",
+      "exchange": "NYSE",
+      "sic": "1311",
+      "industry": "Crude Petroleum & Natural Gas",
+      "ranking": {
+        "composite_rank_score": 5.5,
+        "rank_fcf_yield": 3,
+        "rank_ev_ebitda": 8
+      },
+      "metrics": {
+        "price": 146.37,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 518484224,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-29",
+        "market_cap": 75890533335,
+        "yahoo_market_cap": 75890533335,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 78065533335,
+        "pe_trailing": 9.27,
+        "pb": 2.29,
+        "ev_ebitda": 5.0,
+        "fcf_yield": 0.1783,
+        "debt_to_equity": 0.2393,
+        "current_ratio": 1.9,
+        "roe": 0.2583,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.0497,
+        "ttm_revenue": 29728000000,
+        "ttm_net_income": 8186000000,
+        "ttm_ebitda": 15625000000,
+        "ttm_cfo": 14060000000,
+        "ttm_capex": 530000000,
+        "ttm_fcf": 13530000000,
+        "equity": 33101000000,
+        "total_debt": 7922000000,
+        "debt_method": "LongTermDebtCurrent+LongTermDebtNoncurrent",
+        "cash_and_sti": 5747000000,
+        "gross_margin_latest_fy": "N/A",
+        "gross_margin_3y_ago": "N/A",
+        "operating_margin_latest_fy": 0.2821,
+        "operating_margin_3y_ago": 0.3878,
+        "nonop_share_of_pretax": 0.0132,
+        "gains_share_of_pretax": "N/A",
+        "ttm_gains_tagged": "N/A",
+        "diluted_shares_change_3y": -0.0698,
+        "dps_annual": "2025-12-31:3.99; 2024-12-31:3.705; 2023-12-31:5.885",
+        "dividend_cut": true,
+        "ni_annual": "2025-12-31:4980000000; 2024-12-31:6403000000; 2023-12-31:7594000000; 2022-12-31:7759000000; 2021-12-31:4664000000",
+        "revenue_annual": "2025-12-31:22632000000; 2024-12-31:23698000000; 2023-12-31:24186000000; 2022-12-31:25702000000; 2021-12-31:18642000000",
+        "period_end": "2026-09-30",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-11-05",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000227/eog-20260930.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000821189.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/EOG",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/eog/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      },
+      "analysis": {
+        "value_trap_risk": "Medium",
+        "value_trap_justification": "EOG exhibits classic cyclical value-trap characteristics, including multi-year margin compression, falling annual net income, and a historical dividend cut, even though its balance sheet remains exceptionally healthy and cash flow generation is high.",
+        "core_thesis": "EOG Resources Inc is a major independent crude oil and natural gas producer that screens exceptionally cheap due to a low EV/EBITDA of 5.0 and a high TTM free cash flow yield of 17.83%. The company boasts a strong balance sheet with a debt-to-equity ratio of 0.2393 and robust operational cash generation, yet trades at low multiples due to broader commodity cycle headwinds.",
+        "bull_case": [
+          "High TTM free cash flow of $13,530,000,000 providing substantial capital return capacity.",
+          "Strong balance sheet featuring $5,747,000,000 in cash and short-term investments against total debt of $7,922,000,000.",
+          "Disciplined share repurchases reflected by a 3-year diluted shares reduction of -0.0698."
+        ],
+        "bear_case": [
+          "Multi-year operating margin compression, falling from 0.3878 three years ago to 0.2821 in the latest period.",
+          "Cyclical net income decline, dropping from $7,594,000,000 in 2023 to $4,980,000,000 in 2025.",
+          "Identified dividend cut flagged in the quantitative record (annual DPS shifting from 5.885 in 2023 to 3.99 in 2025)."
+        ],
+        "watch_items": [
+          "Commodity price volatility",
+          "Operating margin trends",
+          "Capital return sustainability"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "ticker": "CF",
+      "name": "CF Industries Holdings, Inc.",
+      "exchange": "NYSE",
+      "sic": "2870",
+      "industry": "Agricultural Chemicals",
+      "ranking": {
+        "composite_rank_score": 6.0,
+        "rank_fcf_yield": 8,
+        "rank_ev_ebitda": 4
+      },
+      "metrics": {
+        "price": 109.59,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 146284911,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-02",
+        "market_cap": 16031362861,
+        "yahoo_market_cap": 16031362861,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 16428362861,
+        "pe_trailing": 7.35,
+        "pb": 2.8,
+        "ev_ebitda": 3.91,
+        "fcf_yield": 0.1298,
+        "debt_to_equity": 0.5613,
+        "current_ratio": 2.98,
+        "roe": 0.4125,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.0203,
+        "ttm_revenue": 7940000000,
+        "ttm_net_income": 2182000000,
+        "ttm_ebitda": 4206000000,
+        "ttm_cfo": 3083000000,
+        "ttm_capex": 1002000000,
+        "ttm_fcf": 2081000000,
+        "equity": 5731000000,
+        "total_debt": 3217000000,
+        "debt_method": "LongTermDebtNoncurrent",
+        "cash_and_sti": 2820000000,
+        "gross_margin_latest_fy": 0.3845,
+        "gross_margin_3y_ago": 0.524,
+        "operating_margin_latest_fy": 0.3247,
+        "operating_margin_3y_ago": 0.4825,
+        "nonop_share_of_pretax": -0.0006,
+        "gains_share_of_pretax": -0.0044,
+        "ttm_gains_tagged": "GainLossOnSaleOfPropertyPlantEquipment=-14000000",
+        "diluted_shares_change_3y": -0.2057,
+        "dps_annual": "2025-12-31:2; 2024-12-31:2; 2023-12-31:1.6",
+        "dividend_cut": false,
+        "ni_annual": "2025-12-31:1455000000; 2024-12-31:1218000000; 2023-12-31:1525000000; 2022-12-31:3346000000; 2021-12-31:917000000",
+        "revenue_annual": "2025-12-31:7084000000; 2024-12-31:5936000000; 2023-12-31:6631000000; 2022-12-31:11186000000; 2021-12-31:6538000000",
+        "period_end": "2026-09-30",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-11-05",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1324404/000132440426000025/cf-20260930.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001324404.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/CF",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/cf/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      },
+      "analysis": {
+        "value_trap_risk": "Medium",
+        "value_trap_justification": "While the low EV/EBITDA of 3.91x and trailing P/E of 7.35x make the stock look exceptionally cheap, earnings are sensitive to cyclical nitrogen prices and natural gas volatility, alongside an active antitrust lawsuit.",
+        "core_thesis": "CF Industries Holdings, Inc. is a leading global producer of agricultural fertilizers, primarily nitrogen-based products like ammonia, urea, and UAN. The company benefits from low-cost North American natural gas feedstock and generates substantial free cash flow, yet screens cheaply due to cyclical earnings volatility.",
+        "bull_case": [
+          "Strong free cash flow yield of 12.98% backed by robust TTM cash flow from operations of $3,083 million.",
+          "Substantial share count reduction, with diluted shares decreasing by 20.57% over the past three years.",
+          "Favorable North American feedstock cost advantage due to cheap domestic natural gas compared to European and Asian competitors."
+        ],
+        "bear_case": [
+          "Cyclical margin compression evidenced by historical declines in operating margins from 48.25% three years ago.",
+          "Ongoing antitrust class-action litigation involving major fertilizer producers in federal court alleging Sherman Act violations.",
+          "Commodity price exposure tied to global nitrogen pricing and agricultural economics."
+        ],
+        "watch_items": [
+          "Antitrust litigation updates",
+          "Natural gas feedstock prices",
+          "Nitrogen fertilizer pricing trends",
+          "Share repurchase pacing"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "ticker": "LRN",
+      "name": "Stride, Inc.",
+      "exchange": "NYSE",
+      "sic": "8200",
+      "industry": "Services-Educational Services",
+      "ranking": {
+        "composite_rank_score": 7.0,
+        "rank_fcf_yield": 5,
+        "rank_ev_ebitda": 9
+      },
+      "metrics": {
+        "price": 82.14,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 42048853,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-16",
+        "market_cap": 3453892760,
+        "yahoo_market_cap": 3453892760,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 3083148760,
+        "pe_trailing": 10.33,
+        "pb": 2.07,
+        "ev_ebitda": 5.15,
+        "fcf_yield": 0.1461,
+        "debt_to_equity": 0.2503,
+        "current_ratio": 2.56,
+        "roe": 0.209,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.1054,
+        "ttm_revenue": 2536575000,
+        "ttm_net_income": 334311000,
+        "ttm_ebitda": 598314000,
+        "ttm_cfo": 504807000,
+        "ttm_capex": 285000,
+        "ttm_fcf": 504522000,
+        "equity": 1671765000,
+        "total_debt": 418431000,
+        "debt_method": "LongTermDebtCurrent+LongTermDebt",
+        "cash_and_sti": 789175000,
+        "gross_margin_latest_fy": 0.3775,
+        "gross_margin_3y_ago": 0.3522,
+        "operating_margin_latest_fy": 0.179,
+        "operating_margin_3y_ago": 0.0901,
+        "nonop_share_of_pretax": -0.0301,
+        "gains_share_of_pretax": "N/A",
+        "ttm_gains_tagged": "N/A",
+        "diluted_shares_change_3y": 0.1078,
+        "dps_annual": "N/A",
+        "dividend_cut": "N/A",
+        "ni_annual": "2026-06-30:338192000; 2025-06-30:287941000; 2024-06-30:204183000; 2023-06-30:126867000; 2022-06-30:107130000",
+        "revenue_annual": "2026-06-30:2518081000; 2025-06-30:2405317000; 2024-06-30:2040069000; 2023-06-30:1837358000; 2022-06-30:1686666000",
+        "period_end": "2026-09-30",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-10-21",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1157408/000110465926117480/lrn-20260930x10q.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001157408.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/LRN",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/lrn/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      },
+      "analysis": {
+        "value_trap_risk": "Low",
+        "value_trap_justification": "Earnings and cash flows are strongly supported by actual operating results, high cash balances, and structural top-line growth rather than non-recurring gains or gimmicks.",
+        "core_thesis": "Stride, Inc. provides innovative online and blended education solutions, primarily focused on virtual public schools for students. The company features strong historical revenue growth, robust free cash flow conversion, and a clean balance sheet, yet trades at low valuation multiples like 5.15x EV/EBITDA.",
+        "bull_case": [
+          "Exceptional free cash flow generation with ttm_fcf of $504,522,000 and a 14.61% FCF yield.",
+          "Strong balance sheet profile backed by $789,175,000 in cash and short-term investments against manageable debt.",
+          "Consistent top-line expansion supported by a 5-year revenue CAGR of 10.54% and improving operating margins."
+        ],
+        "bear_case": [
+          "Potential headwinds from declining gross margins reported in recent periods.",
+          "Share dilution risk indicated by a 3-year diluted shares change of 10.78%.",
+          "Regulatory dependence and potential policy shifts regarding charter schools and virtual public education funding."
+        ],
+        "watch_items": [
+          "Gross margin trends",
+          "Share repurchase execution",
+          "Virtual school legislation"
+        ]
+      }
+    },
+    {
+      "rank": 8,
       "ticker": "GNTX",
       "name": "GENTEX CORP",
       "exchange": "Nasdaq",
       "sic": "3714",
       "industry": "Motor Vehicle Parts & Accessories",
       "ranking": {
-        "composite_rank_score": 6.0,
-        "rank_fcf_yield": 4,
-        "rank_ev_ebitda": 8
+        "composite_rank_score": 10.5,
+        "rank_fcf_yield": 9,
+        "rank_ev_ebitda": 12
       },
       "metrics": {
         "price": 19.86,
@@ -372,123 +717,36 @@
       },
       "analysis": {
         "value_trap_risk": "Low",
-        "value_trap_justification": "Gentex demonstrates pristine financial health with zero debt, consistent profitability, and high cash conversion, ruling out typical balance-sheet or earnings-quality red flags despite modest cyclical margin pressure.",
-        "core_thesis": "Gentex Corporation designs and manufactures automatic-dimming rearview mirrors and electronics for the automotive industry, featuring a pristine balance sheet and robust free cash flow generation. The company screens cheap at an EV/EBITDA of 6.53 and an FCF yield of 11.02% due to broader macroeconomic headwinds facing automotive suppliers.",
+        "value_trap_justification": "Gentex exhibits zero total debt, consistently positive net income, and robust free cash flow conversion rather than dependence on one-off gains or accounting tricks.",
+        "core_thesis": "Gentex Corp designs and manufactures digital vision, auto-dimming rearview mirrors, and electronics for the global automotive industry, featuring pristine balance-sheet quality with zero total debt. The company screens cheap on a P/E of 10.28 and an EV/EBITDA of 6.53 due to cyclical exposure within the broader automotive supplier sector.",
         "bull_case": [
-          "Debt-free balance sheet with zero short-term or long-term borrowings and a current ratio of 2.92",
-          "Strong free cash flow conversion, delivering $449,386,021 in TTM FCF and an 11.02% FCF yield",
-          "Active share repurchase program reducing diluted shares by 5.78% over three years while maintaining consistent annual dividends"
+          "Pristine balance sheet with zero total debt and a current ratio of 2.92.",
+          "Strong free cash flow generation with an 11.02% FCF yield based on $449.39 million of TTM FCF.",
+          "Strategic expansion beyond auto mirrors into a $2 billion electronics addressable market and ongoing share repurchases."
         ],
         "bear_case": [
-          "Cyclical exposure to global automotive production volumes and tightening regulatory environments",
-          "Operating margin compression from 19.28% three years ago to 18.70% in the latest fiscal year, alongside integration expenses from the VOXX acquisition",
-          "Downside risk from customer concentration and potential volatility in electronics and tariff reimbursement recoveries"
+          "Cyclical vulnerability to automotive production volumes and macroeconomic headwinds affecting vehicle demand.",
+          "Potential tariff uncertainty and regulatory developments, including past IEEPA tariff refunds that may not recur.",
+          "Integration risks and increased operating expenses stemming from corporate acquisitions such as VOXX."
         ],
         "watch_items": [
-          "Auto production volumes",
-          "VOXX integration expenses",
-          "Tariff refund developments"
+          "Auto production volume trends",
+          "Tariff refund developments",
+          "VOXX acquisition integration"
         ]
       }
     },
     {
-      "rank": 5,
-      "ticker": "EZPW",
-      "name": "EZCORP INC",
-      "exchange": "Nasdaq",
-      "sic": "5900",
-      "industry": "Retail-Miscellaneous Retail",
-      "ranking": {
-        "composite_rank_score": 6.5,
-        "rank_fcf_yield": 7,
-        "rank_ev_ebitda": 6
-      },
-      "metrics": {
-        "price": 22.35,
-        "price_date": "2026-12-23",
-        "shares_outstanding": 61348327,
-        "shares_source": "Yahoo Finance sharesOutstanding (SEC dei N/A)",
-        "market_cap": 1371135132,
-        "yahoo_market_cap": 1371135132,
-        "mcap_gap_vs_yahoo": 0.0,
-        "enterprise_value": 1596027132,
-        "pe_trailing": 8.26,
-        "pb": 1.15,
-        "ev_ebitda": 5.74,
-        "fcf_yield": 0.1027,
-        "debt_to_equity": 0.4361,
-        "current_ratio": 4.54,
-        "roe": 0.1496,
-        "roe_basis": "avg equity",
-        "revenue_cagr_5y": 0.1759,
-        "ttm_revenue": 1694710000,
-        "ttm_net_income": 165909000,
-        "ttm_ebitda": 277937000,
-        "ttm_cfo": 186165000,
-        "ttm_capex": 45405000,
-        "ttm_fcf": 140760000,
-        "equity": 1192441000,
-        "total_debt": 520008000,
-        "debt_method": "LongTermDebtNoncurrent",
-        "cash_and_sti": 295116000,
-        "gross_margin_latest_fy": 0.5812,
-        "gross_margin_3y_ago": 0.5813,
-        "operating_margin_latest_fy": 0.1414,
-        "operating_margin_3y_ago": 0.0878,
-        "nonop_share_of_pretax": 0.002,
-        "gains_share_of_pretax": -0.0013,
-        "ttm_gains_tagged": "GainLossOnSaleOfPropertyPlantEquipment=-281000",
-        "diluted_shares_change_3y": 0.0354,
-        "dps_annual": "N/A",
-        "dividend_cut": "N/A",
-        "ni_annual": "2026-09-30:165909000; 2025-09-30:109613000; 2024-09-30:83095000; 2023-09-30:38463000; 2022-09-30:50160000",
-        "revenue_annual": "2026-09-30:1694710000; 2025-09-30:1274280000; 2024-09-30:1161602000; 2023-09-30:1049041000; 2022-09-30:886225000",
-        "period_end": "2026-09-30",
-        "latest_form": "10-K",
-        "latest_filed": "2026-11-12",
-        "flags": "share count from Yahoo (SEC N/A)"
-      },
-      "sources": {
-        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/876523/000087652326000076/ezpw-20260930.htm",
-        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000876523.json",
-        "yahoo_finance_url": "https://finance.yahoo.com/quote/EZPW",
-        "stockanalysis_url": "https://stockanalysis.com/stocks/ezpw/",
-        "sec_data_asof": "2026-12-23",
-        "price_asof": "2026-12-23"
-      },
-      "analysis": {
-        "value_trap_risk": "Low",
-        "value_trap_justification": "Earnings and cash flows are supported by verifiable multi-year revenue expansion and consistent operating margin improvement rather than one-off gains or accounting anomalies.",
-        "core_thesis": "EZCORP Inc. provides pawn loans and buys and sells previously owned merchandise, operating primarily in the US and Latin America. The business exhibits solid operating margin expansion from 0.0878 to 0.1414 over a three-year period and strong revenue growth, screening cheap at an 8.26 trailing P/E and 5.74 EV/EBITDA due to cyclical considerations and dual-class voting structures.",
-        "bull_case": [
-          "Strong free cash flow generation with a TTM FCF of $140,760,000 supporting a 10.27% FCF yield.",
-          "Solid operational growth demonstrated by a 5-year revenue CAGR of 17.59% and expanding operating margins from 8.78% to 14.14%.",
-          "Healthy balance sheet structure with a current ratio of 4.54 and total cash and short-term investments of $295,116,000 against $520,008,000 of long-term debt."
-        ],
-        "bear_case": [
-          "Dual-class voting structure where Class B Voting Common Stock is held by a single stockholder, creating governance and control risks for Class A non-voting shareholders.",
-          "Recent post-earnings pullbacks and market skepticism following a significant multi-year run, highlighted by recent Zacks Bear of the Day designations.",
-          "Cyclical sensitivity tied to consumer credit demand and pawn loan volumes which can fluctuate based on macroeconomic conditions."
-        ],
-        "watch_items": [
-          "Pawn loan balance growth",
-          "Latin American segment performance",
-          "Class B voting control",
-          "Operating margin sustainability"
-        ]
-      }
-    },
-    {
-      "rank": 6,
+      "rank": 9,
       "ticker": "AEO",
       "name": "AMERICAN EAGLE OUTFITTERS INC",
       "exchange": "NYSE",
       "sic": "5651",
       "industry": "Retail-Family Clothing Stores",
       "ranking": {
-        "composite_rank_score": 6.5,
-        "rank_fcf_yield": 8,
-        "rank_ev_ebitda": 5
+        "composite_rank_score": 10.5,
+        "rank_fcf_yield": 14,
+        "rank_ev_ebitda": 7
       },
       "metrics": {
         "price": 19.3,
@@ -545,37 +803,192 @@
       },
       "analysis": {
         "value_trap_risk": "Medium",
-        "value_trap_justification": "While the stock screens exceptionally cheap on a trailing P/E and EV/EBITDA basis with strong cash conversion, long-term operating margins have contracted slightly and top-line growth remains subdued, creating typical apparel retail cyclical headwinds.",
-        "core_thesis": "American Eagle Outfitters operates specialty family apparel stores focusing on denim and casual wear, currently screens cheap due to low P/E and EV/EBITDA multiples with healthy free cash flow generation. The business maintains a strong balance sheet with minimal net debt and an attractive FCF yield of approximately 8.96%. However, historical operating margin compression and cyclical retail risks continue to weigh on long-term sentiment.",
+        "value_trap_justification": "While the low EV/EBITDA multiple and solid free cash flow yield make AEO look deeply undervalued, the apparel retail space is structurally cyclical with low operating margins, keeping value-trap risk at a moderate level.",
+        "core_thesis": "American Eagle Outfitters is a specialty apparel retailer focusing on denim and casual wear that screens cheaply due to low EV/EBITDA and high free cash flow yields. The company boasts a strong balance sheet with minimal net debt and an established brand portfolio including American Eagle and Aerie. However, it operates in a highly competitive, cyclical family clothing market subject to shifting fashion trends.",
         "bull_case": [
-          "Strong free cash flow yield of 8.96% backed by consistent TTM cash flow from operations of $547,616,000.",
-          "Robust balance sheet with low total debt of $66,500,000 and a current ratio of 1.6, reflecting strong liquidity.",
-          "Share count reduction with a 3-year diluted shares change of -14.17%, enhancing per-share value."
+          "Attractive valuation multiples with an EV/EBITDA of 4.95 and a TTM FCF yield approaching 9%",
+          "Robust balance sheet characterized by very low long-term debt and a current ratio of 1.6",
+          "Shareholder-friendly capital allocation evidenced by a 14.17% reduction in diluted shares over three years"
         ],
         "bear_case": [
-          "Cyclicality and intense competition in the apparel retail sector, leaving margins vulnerable to shifting consumer trends.",
-          "Operating margin compression compared to historical levels, with operating margin at 4.08% against 4.95% three years prior.",
-          "Modest 5-year revenue CAGR of 2.58% highlighting slow top-line secular growth."
+          "Vulnerability to rapid shifts in teen and young adult fashion trends affecting denim and apparel demand",
+          "Historically modest operating margins hovering around 4% to 5% with multi-year margin compression from 3-year highs",
+          "Exposed to broader discretionary retail spending pressures and promotional headwinds"
         ],
         "watch_items": [
           "Denim trend adoption",
           "Operating margin trends",
-          "Inventory levels and promotional cadence",
-          "Free cash flow conversion"
+          "Inventory turnover rates",
+          "Comp store sales growth"
         ]
       }
     },
     {
-      "rank": 7,
+      "rank": 10,
+      "ticker": "EZPW",
+      "name": "EZCORP INC",
+      "exchange": "Nasdaq",
+      "sic": "5900",
+      "industry": "Retail-Miscellaneous Retail",
+      "ranking": {
+        "composite_rank_score": 11.0,
+        "rank_fcf_yield": 12,
+        "rank_ev_ebitda": 10
+      },
+      "metrics": {
+        "price": 22.35,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 61348327,
+        "shares_source": "Yahoo Finance sharesOutstanding (SEC dei N/A)",
+        "market_cap": 1371135132,
+        "yahoo_market_cap": 1371135132,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 1596027132,
+        "pe_trailing": 8.26,
+        "pb": 1.15,
+        "ev_ebitda": 5.74,
+        "fcf_yield": 0.1027,
+        "debt_to_equity": 0.4361,
+        "current_ratio": 4.54,
+        "roe": 0.1496,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.1759,
+        "ttm_revenue": 1694710000,
+        "ttm_net_income": 165909000,
+        "ttm_ebitda": 277937000,
+        "ttm_cfo": 186165000,
+        "ttm_capex": 45405000,
+        "ttm_fcf": 140760000,
+        "equity": 1192441000,
+        "total_debt": 520008000,
+        "debt_method": "LongTermDebtNoncurrent",
+        "cash_and_sti": 295116000,
+        "gross_margin_latest_fy": 0.5812,
+        "gross_margin_3y_ago": 0.5813,
+        "operating_margin_latest_fy": 0.1414,
+        "operating_margin_3y_ago": 0.0878,
+        "nonop_share_of_pretax": 0.002,
+        "gains_share_of_pretax": -0.0013,
+        "ttm_gains_tagged": "GainLossOnSaleOfPropertyPlantEquipment=-281000",
+        "diluted_shares_change_3y": 0.0354,
+        "dps_annual": "N/A",
+        "dividend_cut": "N/A",
+        "ni_annual": "2026-09-30:165909000; 2025-09-30:109613000; 2024-09-30:83095000; 2023-09-30:38463000; 2022-09-30:50160000",
+        "revenue_annual": "2026-09-30:1694710000; 2025-09-30:1274280000; 2024-09-30:1161602000; 2023-09-30:1049041000; 2022-09-30:886225000",
+        "period_end": "2026-09-30",
+        "latest_form": "10-K",
+        "latest_filed": "2026-11-12",
+        "flags": "share count from Yahoo (SEC N/A)"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/876523/000087652326000076/ezpw-20260930.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000876523.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/EZPW",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/ezpw/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      },
+      "analysis": {
+        "value_trap_risk": "Medium",
+        "value_trap_justification": "While current valuation multiples are low and operating metrics have improved, pawn operations are sensitive to macroeconomic cycles, and the stock faces recent negative momentum after a multi-fold historical run.",
+        "core_thesis": "EZCORP provides pawn loans and buys/sells previously owned merchandise across the US and Latin America. The business screens exceptionally cheap on trailing P/E (8.26x), EV/EBITDA (5.74x), and FCF yield (10.27%) due to strong multi-year revenue growth and margin expansion, though recent post-run pullbacks indicate market skepticism regarding cyclical sustainability.",
+        "bull_case": [
+          "Robust FCF generation with TTM FCF reaching $140,760,000, supporting a high 10.27% FCF yield.",
+          "Consistent revenue growth with a 5-year CAGR of 17.59% and TTM revenue expanding to $1,694,710,000.",
+          "Operating margins have significantly improved over the medium term, rising from 8.78% three years ago to 14.14% in the latest fiscal year."
+        ],
+        "bear_case": [
+          "Stock has experienced a substantial prior run, raising questions about whether earnings have hit a cyclical peak.",
+          "Dual-class share structure featuring restricted Class A non-voting common stock and tightly held Class B voting control.",
+          "Recent post-earnings stock price erosion reflecting potential growth deceleration or margin headwinds."
+        ],
+        "watch_items": [
+          "Pawn loan balance growth",
+          "Operating margin sustainability",
+          "Class B voting concentration",
+          "Latin America segment performance"
+        ]
+      }
+    }
+  ],
+  "other_passing_stocks": [
+    {
+      "rank": 11,
+      "ticker": "ENS",
+      "name": "EnerSys",
+      "exchange": "NYSE",
+      "sic": "3690",
+      "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+      "ranking": {
+        "composite_rank_score": 12.0,
+        "rank_fcf_yield": 6,
+        "rank_ev_ebitda": 18
+      },
+      "metrics": {
+        "price": 132.28,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 35586729,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-06",
+        "market_cap": 4707412469,
+        "yahoo_market_cap": 4707412469,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 5246759469,
+        "pe_trailing": 12.6,
+        "pb": 2.47,
+        "ev_ebitda": 8.29,
+        "fcf_yield": 0.1382,
+        "debt_to_equity": 0.4275,
+        "current_ratio": 2.39,
+        "roe": 0.1983,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.0281,
+        "ttm_revenue": 3792609000,
+        "ttm_net_income": 373697000,
+        "ttm_ebitda": 632851000,
+        "ttm_cfo": 701400000,
+        "ttm_capex": 50973000,
+        "ttm_fcf": 650427000,
+        "equity": 1906066000,
+        "total_debt": 814847000,
+        "debt_method": "ShortTermBorrowings+LongTermDebtNoncurrent",
+        "cash_and_sti": 275500000,
+        "gross_margin_latest_fy": 0.2926,
+        "gross_margin_3y_ago": 0.2265,
+        "operating_margin_latest_fy": 0.1137,
+        "operating_margin_3y_ago": 0.0751,
+        "nonop_share_of_pretax": -0.0549,
+        "gains_share_of_pretax": -0.0036,
+        "ttm_gains_tagged": "GainLossOnSaleOfPropertyPlantEquipment=-1602000",
+        "diluted_shares_change_3y": -0.077,
+        "dps_annual": "2026-03-31:1.03; 2025-03-31:0.95; 2024-03-31:0.85",
+        "dividend_cut": false,
+        "ni_annual": "2026-03-31:293557000; 2025-03-31:363735000; 2024-03-31:269096000; 2023-03-31:175810000; 2022-03-31:143911000",
+        "revenue_annual": "2026-03-31:3751376000; 2025-03-31:3617579000; 2024-03-31:3581871000; 2023-03-31:3708579000; 2022-03-31:3357319000",
+        "period_end": "2026-10-04",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-11-12",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1289308/000162828026073034/ens-20261004.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001289308.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/ENS",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/ens/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      }
+    },
+    {
+      "rank": 12,
       "ticker": "ZD",
       "name": "ZIFF DAVIS, INC.",
       "exchange": "Nasdaq",
       "sic": "4822",
       "industry": "Telegraph & Other Message Communications",
       "ranking": {
-        "composite_rank_score": 7.5,
-        "rank_fcf_yield": 12,
-        "rank_ev_ebitda": 3
+        "composite_rank_score": 12.5,
+        "rank_fcf_yield": 20,
+        "rank_ev_ebitda": 5
       },
       "metrics": {
         "price": 48.28,
@@ -629,126 +1042,19 @@
         "stockanalysis_url": "https://stockanalysis.com/stocks/zd/",
         "sec_data_asof": "2026-12-23",
         "price_asof": "2026-12-23"
-      },
-      "analysis": {
-        "value_trap_risk": "High",
-        "value_trap_justification": "The ultra-low trailing P/E of 2.58x is heavily distorted by an isolated $802.6 million gain on the sale of a business rather than recurring operational earnings, masking flat underlying top-line growth.",
-        "core_thesis": "Ziff Davis operates as a digital media and internet company encompassing a portfolio of prominent tech, health, and shopping brands. The stock screens exceptionally cheap on trailing earnings and enterprise value multiples due to significant gains on asset sales, but core revenues exhibit prolonged stagnation.",
-        "bull_case": [
-          "Substantial cash and short-term investments balance of $1,407,680,000 providing robust balance-sheet flexibility.",
-          "Strong free cash flow generation with a TTM free cash flow of $108,497,000 and positive 6.79% FCF yield.",
-          "Ongoing share repurchase program authorized through August 2029 supporting per-share value accumulation."
-        ],
-        "bear_case": [
-          "Stagnant multi-year top-line performance with a 5-year revenue CAGR of just 0.6%.",
-          "Distorted trailing GAAP net income driven by large one-off gains such as $802,609,000 tagged for gain/loss on sale of business.",
-          "Active litigation risks including copyright infringement lawsuits against OpenAI and antitrust lawsuits against Google LLC."
-        ],
-        "watch_items": [
-          "OpenAI and Google Litigation Outcomes",
-          "Core Revenue Growth Stabilization",
-          "Capital Allocation and M&A",
-          "Recurring Operating Margin Trends"
-        ]
       }
     },
     {
-      "rank": 8,
-      "ticker": "AMPH",
-      "name": "Amphastar Pharmaceuticals, Inc.",
-      "exchange": "Nasdaq",
-      "sic": "2834",
-      "industry": "Pharmaceutical Preparations",
-      "ranking": {
-        "composite_rank_score": 8.5,
-        "rank_fcf_yield": 5,
-        "rank_ev_ebitda": 12
-      },
-      "metrics": {
-        "price": 30.31,
-        "price_date": "2026-12-23",
-        "shares_outstanding": 42652154,
-        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-30",
-        "market_cap": 1292786765,
-        "yahoo_market_cap": 1292786765,
-        "mcap_gap_vs_yahoo": 0.0,
-        "enterprise_value": 1675154765,
-        "pe_trailing": 13.06,
-        "pb": 1.59,
-        "ev_ebitda": 8.45,
-        "fcf_yield": 0.1075,
-        "debt_to_equity": 0.7526,
-        "current_ratio": 3.32,
-        "roe": 0.1244,
-        "roe_basis": "avg equity",
-        "revenue_cagr_5y": 0.1324,
-        "ttm_revenue": 745787000,
-        "ttm_net_income": 98960000,
-        "ttm_ebitda": 198322000,
-        "ttm_cfo": 175327000,
-        "ttm_capex": 36312000,
-        "ttm_fcf": 139015000,
-        "equity": 814554000,
-        "total_debt": 613002000,
-        "debt_method": "LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations",
-        "cash_and_sti": 230634000,
-        "gross_margin_latest_fy": 0.4946,
-        "gross_margin_3y_ago": 0.4987,
-        "operating_margin_latest_fy": 0.195,
-        "operating_margin_3y_ago": 0.2154,
-        "nonop_share_of_pretax": -0.0784,
-        "gains_share_of_pretax": "N/A",
-        "ttm_gains_tagged": "N/A",
-        "diluted_shares_change_3y": -0.0803,
-        "dps_annual": "N/A",
-        "dividend_cut": "N/A",
-        "ni_annual": "2025-12-31:98094000; 2024-12-31:159519000; 2023-12-31:137545000; 2022-12-31:91386000; 2021-12-31:62116000",
-        "revenue_annual": "2025-12-31:719887000; 2024-12-31:731967000; 2023-12-31:644395000; 2022-12-31:498987000; 2021-12-31:437768000",
-        "period_end": "2026-09-30",
-        "latest_form": "10-Q",
-        "latest_filed": "2026-11-05",
-        "flags": "N/A"
-      },
-      "sources": {
-        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1297184/000129718426000053/amph-20260930x10q.htm",
-        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297184.json",
-        "yahoo_finance_url": "https://finance.yahoo.com/quote/AMPH",
-        "stockanalysis_url": "https://stockanalysis.com/stocks/amph/",
-        "sec_data_asof": "2026-12-23",
-        "price_asof": "2026-12-23"
-      },
-      "analysis": {
-        "value_trap_risk": "Medium",
-        "value_trap_justification": "While valuation multiples are low and cash flows are robust, the presence of an FDA Warning Letter at its IMS subsidiary and manufacturing remediation efforts create ongoing operational uncertainties that could impair future profitability and pipeline execution.",
-        "core_thesis": "Amphastar Pharmaceuticals develops, manufactures, and markets generic and proprietary injectables, inhalation, and intranasal products. The company screens cheaply at a trailing P/E of 13.06x and EV/EBITDA of 8.45x alongside a 10.75% FCF yield due to solid historical revenue expansion and strong cash flow generation. However, ongoing manufacturing challenges and regulatory hurdles pose risks to its business quality.",
-        "bull_case": [
-          "Strong free cash flow yield of 10.75% backed by $139,015,000 in TTM FCF and positive 5-year revenue CAGR of 13.24%.",
-          "Successful portfolio additions such as the BAQSIMI acquisition, which crossed its first annual net sales milestone of $175.0 million in June 2026.",
-          "Share count reduction over the multi-year period, with diluted shares changing by -0.0803 over the last 3 years, enhancing per-share value."
-        ],
-        "bear_case": [
-          "Manufacturing and regulatory vulnerabilities, specifically highlighted by an FDA Warning Letter received by the IMS subsidiary and ongoing remediation efforts.",
-          "Heavy reliance on cGMP compliance where non-compliance, Form 483s, or warning letters can delay product manufacturing, marketing, or approvals.",
-          "Significant contractual obligations and debt load, including total debt of $613,002,000 and major milestone payments like the $100.0 million paid in Q3 2026 for BAQSIMI."
-        ],
-        "watch_items": [
-          "IMS subsidiary FDA Warning Letter remediation",
-          "BAQSIMI product sales and milestones",
-          "cGMP manufacturing facility compliance"
-        ]
-      }
-    },
-    {
-      "rank": 9,
+      "rank": 13,
       "ticker": "APOG",
       "name": "APOGEE ENTERPRISES, INC.",
       "exchange": "Nasdaq",
       "sic": "3231",
       "industry": "Glass Products, Made of  Purchased Glass",
       "ranking": {
-        "composite_rank_score": 8.5,
-        "rank_fcf_yield": 6,
-        "rank_ev_ebitda": 11
+        "composite_rank_score": 14.0,
+        "rank_fcf_yield": 11,
+        "rank_ev_ebitda": 17
       },
       "metrics": {
         "price": 43.02,
@@ -802,39 +1108,85 @@
         "stockanalysis_url": "https://stockanalysis.com/stocks/apog/",
         "sec_data_asof": "2026-12-23",
         "price_asof": "2026-12-23"
-      },
-      "analysis": {
-        "value_trap_risk": "Medium",
-        "value_trap_justification": "While the low valuation and double-digit FCF yield are appealing, multi-year operating margin compression and exposure to cyclical construction litigation pose ongoing structural risks.",
-        "core_thesis": "Apogee Enterprises, Inc. designs and develops value-added glass products, services, and framing systems for commercial construction. The company screens cheap at 13.4x trailing P/E and a 10.59% FCF yield due to cyclical pressures and historical margin compression in the construction supply sector.",
-        "bull_case": [
-          "Strong trailing free cash flow of $95,167,000 supporting a robust 10.59% FCF yield.",
-          "Raised 2027 guidance reflecting operational execution and resilience against market volatility.",
-          "Prudent capital allocation with a 3-year diluted share count reduction of 4.01% and consistent annual dividend growth."
-        ],
-        "bear_case": [
-          "Operating margins have compressed from 0.0873 three years ago to 0.0601 in the latest fiscal year.",
-          "Sluggish top-line performance evidenced by a 5-year revenue CAGR of only 0.0168.",
-          "Routinely involved in construction project disputes, warranty claims, and litigation regarding commercial sealant products."
-        ],
-        "watch_items": [
-          "Operating margin trends",
-          "Construction warranty claims",
-          "Free cash flow conversion"
-        ]
       }
     },
     {
-      "rank": 10,
+      "rank": 14,
+      "ticker": "AMPH",
+      "name": "Amphastar Pharmaceuticals, Inc.",
+      "exchange": "Nasdaq",
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "ranking": {
+        "composite_rank_score": 14.5,
+        "rank_fcf_yield": 10,
+        "rank_ev_ebitda": 19
+      },
+      "metrics": {
+        "price": 30.31,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 42652154,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-30",
+        "market_cap": 1292786765,
+        "yahoo_market_cap": 1292786765,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 1675154765,
+        "pe_trailing": 13.06,
+        "pb": 1.59,
+        "ev_ebitda": 8.45,
+        "fcf_yield": 0.1075,
+        "debt_to_equity": 0.7526,
+        "current_ratio": 3.32,
+        "roe": 0.1244,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.1324,
+        "ttm_revenue": 745787000,
+        "ttm_net_income": 98960000,
+        "ttm_ebitda": 198322000,
+        "ttm_cfo": 175327000,
+        "ttm_capex": 36312000,
+        "ttm_fcf": 139015000,
+        "equity": 814554000,
+        "total_debt": 613002000,
+        "debt_method": "LongTermDebtAndCapitalLeaseObligationsCurrent+LongTermDebtAndCapitalLeaseObligations",
+        "cash_and_sti": 230634000,
+        "gross_margin_latest_fy": 0.4946,
+        "gross_margin_3y_ago": 0.4987,
+        "operating_margin_latest_fy": 0.195,
+        "operating_margin_3y_ago": 0.2154,
+        "nonop_share_of_pretax": -0.0784,
+        "gains_share_of_pretax": "N/A",
+        "ttm_gains_tagged": "N/A",
+        "diluted_shares_change_3y": -0.0803,
+        "dps_annual": "N/A",
+        "dividend_cut": "N/A",
+        "ni_annual": "2025-12-31:98094000; 2024-12-31:159519000; 2023-12-31:137545000; 2022-12-31:91386000; 2021-12-31:62116000",
+        "revenue_annual": "2025-12-31:719887000; 2024-12-31:731967000; 2023-12-31:644395000; 2022-12-31:498987000; 2021-12-31:437768000",
+        "period_end": "2026-09-30",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-11-05",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1297184/000129718426000053/amph-20260930x10q.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297184.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/AMPH",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/amph/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      }
+    },
+    {
+      "rank": 15,
       "ticker": "PHIN",
       "name": "PHINIA INC.",
       "exchange": "NYSE",
       "sic": "3714",
       "industry": "Motor Vehicle Parts & Accessories",
       "ranking": {
-        "composite_rank_score": 9.5,
-        "rank_fcf_yield": 9,
-        "rank_ev_ebitda": 10
+        "composite_rank_score": 14.5,
+        "rank_fcf_yield": 15,
+        "rank_ev_ebitda": 14
       },
       "metrics": {
         "price": 70.87,
@@ -888,42 +1240,19 @@
         "stockanalysis_url": "https://stockanalysis.com/stocks/phin/",
         "sec_data_asof": "2026-12-23",
         "price_asof": "2026-12-23"
-      },
-      "analysis": {
-        "value_trap_risk": "Medium",
-        "value_trap_justification": "While the low valuation multiples and strong free cash flow yield are enticing, the multi-year operating margin compression and secular exposure to traditional internal combustion engine markets warrant a medium value-trap concern.",
-        "core_thesis": "PHINIA Inc. is a leading independent manufacturer of fuel systems, electrical systems, and aftermarket components spun off from BorgWarner, trading at a low P/E of 13.48 and a robust FCF yield of 8.91%. Despite secular headwinds in internal combustion engines, the company generates solid operational cash flows and maintains a shareholder-friendly capital return policy with consistent dividend growth.",
-        "bull_case": [
-          "Attractive valuation offering a trailing P/E of 13.48 and an EV/EBITDA of 6.89 alongside an 8.91% FCF yield.",
-          "Disciplined capital allocation evidenced by a 14.68% reduction in diluted shares over three years and growing annual dividends.",
-          "Strong balance sheet liquidity with $436 million in cash and short-term investments supporting a current ratio of 1.7."
-        ],
-        "bear_case": [
-          "Operating margins have experienced multi-year compression, dropping from 0.095 three years ago to 0.0729 in the latest fiscal year.",
-          "Secular industry transition away from internal combustion engine vehicles presents long-term top-line volume headwinds.",
-          "Dynamic and uncertain tariff environments, along with evolving trade policies, create ongoing cost and margin pressures."
-        ],
-        "watch_items": [
-          "Operating margin trends",
-          "EV/ICE mix transition",
-          "Tariff and trade policy impacts",
-          "Free cash flow conversion"
-        ]
       }
-    }
-  ],
-  "other_passing_stocks": [
+    },
     {
-      "rank": 11,
+      "rank": 16,
       "ticker": "CTSH",
       "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
       "exchange": "Nasdaq",
       "sic": "7371",
       "industry": "Services-Computer Programming Services",
       "ranking": {
-        "composite_rank_score": 9.5,
-        "rank_fcf_yield": 10,
-        "rank_ev_ebitda": 9
+        "composite_rank_score": 14.5,
+        "rank_fcf_yield": 16,
+        "rank_ev_ebitda": 13
       },
       "metrics": {
         "price": 59.72,
@@ -980,16 +1309,16 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 17,
       "ticker": "INGR",
       "name": "Ingredion Inc",
       "exchange": "NYSE",
       "sic": "2040",
       "industry": "Grain Mill Products",
       "ranking": {
-        "composite_rank_score": 10.0,
-        "rank_fcf_yield": 13,
-        "rank_ev_ebitda": 7
+        "composite_rank_score": 16.0,
+        "rank_fcf_yield": 21,
+        "rank_ev_ebitda": 11
       },
       "metrics": {
         "price": 86.2,
@@ -1046,16 +1375,280 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 18,
+      "ticker": "TILE",
+      "name": "INTERFACE INC",
+      "exchange": "Nasdaq",
+      "sic": "2273",
+      "industry": "Carpets & Rugs",
+      "ranking": {
+        "composite_rank_score": 16.5,
+        "rank_fcf_yield": 18,
+        "rank_ev_ebitda": 15
+      },
+      "metrics": {
+        "price": 28.42,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 57800460,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-05",
+        "market_cap": 1642689078,
+        "yahoo_market_cap": 1642689078,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 1691825078,
+        "pe_trailing": 11.85,
+        "pb": 2.3,
+        "ev_ebitda": 7.09,
+        "fcf_yield": 0.0823,
+        "debt_to_equity": 0.1825,
+        "current_ratio": 2.3,
+        "roe": 0.2078,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.0368,
+        "ttm_revenue": 1442864000,
+        "ttm_net_income": 138627000,
+        "ttm_ebitda": 238467000,
+        "ttm_cfo": 187497000,
+        "ttm_capex": 52322000,
+        "ttm_fcf": 135175000,
+        "equity": 713546000,
+        "total_debt": 130213000,
+        "debt_method": "LongTermDebtCurrent+LongTermDebtNoncurrent",
+        "cash_and_sti": 81077000,
+        "gross_margin_latest_fy": 0.3875,
+        "gross_margin_3y_ago": 0.3373,
+        "operating_margin_latest_fy": 0.1182,
+        "operating_margin_3y_ago": 0.0581,
+        "nonop_share_of_pretax": -0.0303,
+        "gains_share_of_pretax": "N/A",
+        "ttm_gains_tagged": "N/A",
+        "diluted_shares_change_3y": 0.005,
+        "dps_annual": "2025-12-28:0.06; 2024-12-29:0.04; 2023-12-31:0.04",
+        "dividend_cut": false,
+        "ni_annual": "2025-12-28:116098000; 2024-12-29:86946000; 2023-12-31:44517000; 2023-01-01:19560000; 2022-01-02:55234000",
+        "revenue_annual": "2025-12-28:1386854000; 2024-12-29:1315658000; 2023-12-31:1261498000; 2023-01-01:1297919000; 2022-01-02:1200398000",
+        "period_end": "2026-10-04",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-11-10",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/715787/000071578726000029/tile-20261004.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000715787.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/TILE",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/tile/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      }
+    },
+    {
+      "rank": 19,
+      "ticker": "CRUS",
+      "name": "CIRRUS LOGIC, INC.",
+      "exchange": "Nasdaq",
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "ranking": {
+        "composite_rank_score": 17.5,
+        "rank_fcf_yield": 13,
+        "rank_ev_ebitda": 22
+      },
+      "metrics": {
+        "price": 109.04,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 49862052,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-02",
+        "market_cap": 5436958196,
+        "yahoo_market_cap": 5436958196,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 4716834196,
+        "pe_trailing": 13.14,
+        "pb": 2.48,
+        "ev_ebitda": 9.19,
+        "fcf_yield": 0.0968,
+        "debt_to_equity": 0.0,
+        "current_ratio": 6.41,
+        "roe": 0.1954,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.029,
+        "ttm_revenue": 2048332000,
+        "ttm_net_income": 413705000,
+        "ttm_ebitda": 513199000,
+        "ttm_cfo": 557287000,
+        "ttm_capex": 31043000,
+        "ttm_fcf": 526244000,
+        "equity": 2192168000,
+        "total_debt": 0,
+        "debt_method": "none tagged",
+        "cash_and_sti": 720124000,
+        "gross_margin_latest_fy": 0.5278,
+        "gross_margin_3y_ago": 0.5043,
+        "operating_margin_latest_fy": 0.2305,
+        "operating_margin_3y_ago": 0.1312,
+        "nonop_share_of_pretax": -0.0009,
+        "gains_share_of_pretax": "N/A",
+        "ttm_gains_tagged": "N/A",
+        "diluted_shares_change_3y": -0.077,
+        "dps_annual": "N/A",
+        "dividend_cut": "N/A",
+        "ni_annual": "2026-03-28:414408000; 2025-03-29:331507000; 2024-03-30:274572000; 2023-03-25:176703000; 2022-03-26:326355000",
+        "revenue_annual": "2026-03-28:1997379000; 2025-03-29:1896077000; 2024-03-30:1788890000; 2023-03-25:1897617000; 2022-03-26:1781460000",
+        "period_end": "2026-09-26",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-11-04",
+        "flags": "no debt concepts tagged in filings; debt treated as 0 (verify)"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000054/crus-20260926.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000772406.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/CRUS",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/crus/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      }
+    },
+    {
+      "rank": 20,
+      "ticker": "COLM",
+      "name": "COLUMBIA SPORTSWEAR CO",
+      "exchange": "Nasdaq",
+      "sic": "2300",
+      "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
+      "ranking": {
+        "composite_rank_score": 18.5,
+        "rank_fcf_yield": 17,
+        "rank_ev_ebitda": 20
+      },
+      "metrics": {
+        "price": 66.04,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 50368480,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-23",
+        "market_cap": 3326334465,
+        "yahoo_market_cap": 3326334465,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 3096755465,
+        "pe_trailing": 13.93,
+        "pb": 2.04,
+        "ev_ebitda": 8.72,
+        "fcf_yield": 0.0828,
+        "debt_to_equity": 0.0,
+        "current_ratio": 2.6,
+        "roe": 0.1452,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.021,
+        "ttm_revenue": 3426185000,
+        "ttm_net_income": 238768000,
+        "ttm_ebitda": 355004000,
+        "ttm_cfo": 335823000,
+        "ttm_capex": 60307000,
+        "ttm_fcf": 275516000,
+        "equity": 1631762000,
+        "total_debt": 0,
+        "debt_method": "none tagged",
+        "cash_and_sti": 229579000,
+        "gross_margin_latest_fy": 0.5053,
+        "gross_margin_3y_ago": 0.4939,
+        "operating_margin_latest_fy": 0.0609,
+        "operating_margin_3y_ago": 0.1135,
+        "nonop_share_of_pretax": -0.0031,
+        "gains_share_of_pretax": "N/A",
+        "ttm_gains_tagged": "N/A",
+        "diluted_shares_change_3y": -0.1303,
+        "dps_annual": "2025-12-31:1.2; 2024-12-31:1.2; 2023-12-31:1.2",
+        "dividend_cut": false,
+        "ni_annual": "2025-12-31:177224000; 2024-12-31:223273000; 2023-12-31:251400000; 2022-12-31:311440000; 2021-12-31:354108000",
+        "revenue_annual": "2025-12-31:3397351000; 2024-12-31:3368582000; 2023-12-31:3487203000; 2022-12-31:3464152000; 2021-12-31:3126402000",
+        "period_end": "2026-09-30",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-11-05",
+        "flags": "no debt concepts tagged in filings; debt treated as 0 (verify)"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000162/colm-20260930.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050797.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/COLM",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/colm/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      }
+    },
+    {
+      "rank": 21,
+      "ticker": "HAL",
+      "name": "HALLIBURTON CO",
+      "exchange": "NYSE",
+      "sic": "1389",
+      "industry": "Oil & Gas Field Services, NEC",
+      "ranking": {
+        "composite_rank_score": 19.0,
+        "rank_fcf_yield": 22,
+        "rank_ev_ebitda": 16
+      },
+      "metrics": {
+        "price": 30.51,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 827126342,
+        "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-16",
+        "market_cap": 25235624884,
+        "yahoo_market_cap": 25235624884,
+        "mcap_gap_vs_yahoo": 0.0,
+        "enterprise_value": 30464624884,
+        "pe_trailing": 12.61,
+        "pb": 2.27,
+        "ev_ebitda": 7.61,
+        "fcf_yield": 0.0634,
+        "debt_to_equity": 0.6361,
+        "current_ratio": 2.02,
+        "roe": 0.1877,
+        "roe_basis": "avg equity",
+        "revenue_cagr_5y": 0.0974,
+        "ttm_revenue": 22476000000,
+        "ttm_net_income": 2001000000,
+        "ttm_ebitda": 4004000000,
+        "ttm_cfo": 2630000000,
+        "ttm_capex": 1030000000,
+        "ttm_fcf": 1600000000,
+        "equity": 11118000000,
+        "total_debt": 7072000000,
+        "debt_method": "LongTermDebtCurrent+LongTermDebt",
+        "cash_and_sti": 1843000000,
+        "gross_margin_latest_fy": "N/A",
+        "gross_margin_3y_ago": "N/A",
+        "operating_margin_latest_fy": 0.1019,
+        "operating_margin_3y_ago": 0.1334,
+        "nonop_share_of_pretax": -0.0428,
+        "gains_share_of_pretax": -0.037,
+        "ttm_gains_tagged": "GainLossOnInvestments=-88000000",
+        "diluted_shares_change_3y": -0.0606,
+        "dps_annual": "2024-12-31:0.68; 2023-12-31:0.64; 2022-12-31:0.48",
+        "dividend_cut": false,
+        "ni_annual": "2025-12-31:1283000000; 2024-12-31:2501000000; 2023-12-31:2638000000; 2022-12-31:1572000000; 2021-12-31:1457000000",
+        "revenue_annual": "2025-12-31:22184000000; 2024-12-31:22944000000; 2023-12-31:23018000000; 2022-12-31:20297000000; 2021-12-31:15295000000",
+        "period_end": "2026-09-30",
+        "latest_form": "10-Q",
+        "latest_filed": "2026-10-23",
+        "flags": "N/A"
+      },
+      "sources": {
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000074/hal-20260930.htm",
+        "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000045012.json",
+        "yahoo_finance_url": "https://finance.yahoo.com/quote/HAL",
+        "stockanalysis_url": "https://stockanalysis.com/stocks/hal/",
+        "sec_data_asof": "2026-12-23",
+        "price_asof": "2026-12-23"
+      }
+    },
+    {
+      "rank": 22,
       "ticker": "KFY",
       "name": "KORN FERRY",
       "exchange": "NYSE",
       "sic": "7361",
       "industry": "Services-Employment Agencies",
       "ranking": {
-        "composite_rank_score": 12.0,
-        "rank_fcf_yield": 11,
-        "rank_ev_ebitda": 13
+        "composite_rank_score": 20.0,
+        "rank_fcf_yield": 19,
+        "rank_ev_ebitda": 21
       },
       "metrics": {
         "price": 67.4,
