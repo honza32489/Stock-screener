@@ -1,5 +1,5 @@
 {
-  "run_timestamp": "2026-12-23T23:01:28",
+  "run_timestamp": "2026-12-24T19:45:27",
   "thresholds": {
     "MIN_MARKET_CAP": 500000000.0,
     "PE_MIN": 0.0,
@@ -18,7 +18,7 @@
   "nyse_nasdaq_listings": 7539,
   "unique_companies_nyse_nasdaq": 5997,
   "companies_with_common_ticker": 5977,
-  "sec_facts_asof": "2026-12-23",
+  "sec_facts_asof": "2026-12-24",
   "exclusions": {
     "insurance carrier": 96,
     "bank/thrift": 300,
@@ -38,10 +38,10 @@
     "ev_ebitda": 179,
     "fcf_yield": 184,
     "pe": 213,
-    "roe": 1848,
-    "de": 950,
+    "roe": 1846,
+    "de": 951,
     "ni_5y_positive": 1832,
-    "revenue_not_declining": 749,
+    "revenue_not_declining": 750,
     "market_cap": 111
   },
   "passers": 22,
