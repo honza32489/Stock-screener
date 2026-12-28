@@ -1,5 +1,5 @@
 {
-  "run_timestamp": "2026-12-25T19:32:48",
+  "run_timestamp": "2026-12-28T22:36:06",
   "thresholds": {
     "MIN_MARKET_CAP": 500000000.0,
     "PE_MIN": 0.0,
@@ -15,35 +15,35 @@
     "STALE_DAYS": 300,
     "MCAP_MISMATCH_FLAG": 0.1
   },
-  "nyse_nasdaq_listings": 7539,
-  "unique_companies_nyse_nasdaq": 5997,
-  "companies_with_common_ticker": 5977,
-  "sec_facts_asof": "2026-12-25",
+  "nyse_nasdaq_listings": 7529,
+  "unique_companies_nyse_nasdaq": 5990,
+  "companies_with_common_ticker": 5971,
+  "sec_facts_asof": "2026-12-28",
   "exclusions": {
     "insurance carrier": 96,
     "bank/thrift": 300,
-    "foreign private issuer / ADR (20-F/40-F filer)": 1123,
+    "foreign private issuer / ADR (20-F/40-F filer)": 1122,
     "REIT": 171,
     "BDC / closed-end fund": 67,
-    "SPAC/blank check": 298,
+    "SPAC/blank check": 294,
     "fund/trust": 89,
-    "no US-GAAP XBRL facts": 338
+    "no US-GAAP XBRL facts": 339
   },
-  "companies_screened_with_xbrl": 3495,
+  "companies_screened_with_xbrl": 3493,
   "passed_price_independent_filters_or_NA": 500,
   "prices_found": 500,
   "fail_counts_by_filter": {
     "current_ratio": 1244,
-    "pe": 214,
-    "pb": 225,
-    "ev_ebitda": 178,
-    "fcf_yield": 185,
-    "roe": 1846,
+    "pe": 213,
+    "pb": 227,
+    "ev_ebitda": 179,
+    "fcf_yield": 187,
+    "roe": 1844,
     "de": 951,
-    "ni_5y_positive": 1832,
-    "revenue_not_declining": 750,
-    "market_cap": 111
+    "ni_5y_positive": 1829,
+    "revenue_not_declining": 748,
+    "market_cap": 110
   },
   "passers": 22,
-  "unverifiable_NA": 109
+  "unverifiable_NA": 108
 }
