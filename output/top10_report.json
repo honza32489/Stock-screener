@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-30T23:46:25Z",
+  "last_updated": "2026-12-31T20:50:11Z",
   "generator": {
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
@@ -13,7 +13,7 @@
     "passed_all_filters": 22,
     "analyzed_count": 10,
     "excluded_unverifiable_na": 113,
-    "sec_facts_asof": "2026-12-30",
+    "sec_facts_asof": "2026-12-31",
     "thresholds": {
       "MIN_MARKET_CAP": 500000000.0,
       "PE_MIN": 0.0,
@@ -31,17 +31,17 @@
     }
   },
   "market_summary": {
-    "headline": "Screen of 3,495 Companies Yields 22 Passes with Compelling Valuations and Moderate Value-Trap Risks",
-    "overview": "Out of 3,495 companies screened using US-GAAP XBRL data, exactly 22 passed all 10 filters. An analysis of the top candidates reveals low-to-medium risk profiles categorized by 4 low-risk and 6 medium-risk selections. While headline valuation multiples and free cash flow yields appear deeply attractive, numerous candidates face sector-specific cyclicality, structural headwinds, or non-operating earnings inflation.",
+    "headline": "US Value Screen Filters 3,495 Companies to 22 Passing Stocks with Low to Medium Risk Profiles",
+    "overview": "Out of 3,495 US-GAAP XBRL companies screened, exactly 22 passed all 10 value filters, with the top 10 analyzed in detail. The cohort demonstrates compelling valuation and free cash flow yields, categorized into 3 low-risk and 7 medium-risk value trap profiles. Sector themes highlight cyclical commodity exposure, margin pressures, and governance risks balancing cheap headline multiples.",
     "risk_breakdown": {
-      "Low": 4,
-      "Medium": 6,
+      "Low": 3,
+      "Medium": 7,
       "High": 0
     },
     "top_themes": [
-      "Deeply discounted valuation multiples accompanied by robust double-digit free cash flow yields across multiple sectors",
-      "Prevalence of medium value-trap risks driven by cyclical peak earnings, regulatory pressures, and secular headwinds",
-      "Select passing firms displaying clean balance sheets with minimal debt and consistent operating margin expansion"
+      "Cyclical margin compression and commodity volatility present persistent medium value-trap risks across energy and refining sectors",
+      "Strong balance sheets with net cash and high free cash flow conversion anchor low-risk educational and automotive candidates",
+      "Non-recurring tariff refunds and secular technological threats create temporary earnings distortions among consumer and service names"
     ]
   },
   "stocks": [
@@ -63,8 +63,8 @@
         "shares_outstanding": 171371164,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-22",
         "market_cap": 15346288259,
-        "yahoo_market_cap": 15158233253,
-        "mcap_gap_vs_yahoo": 0.0124,
+        "yahoo_market_cap": 15239482688,
+        "mcap_gap_vs_yahoo": 0.007,
         "enterprise_value": 14787288259,
         "pe_trailing": 4.35,
         "pb": 1.31,
@@ -107,28 +107,28 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001915657.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/DINO",
         "stockanalysis_url": "https://stockanalysis.com/stocks/dino/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
         "value_trap_risk": "Medium",
-        "value_trap_justification": "While valuation metrics like EV/EBITDA of 2.61 and P/E of 4.35 look extremely attractive, the refining sector is prone to cyclical peak earnings and significant margin compression over multi-year horizons.",
-        "core_thesis": "HF Sinclair Corp operates as an independent petroleum refiner and energy company that screens exceptionally cheap due to strong trailing FCF yield of 21.31% and a low EV/EBITDA of 2.61. However, the business exhibits high cyclicality, evidenced by operating margins compressing from 10.61% three years ago to 3.45% in the latest fiscal year.",
+        "value_trap_justification": "While the valuation multiples and cash flows appear remarkably cheap, the multi-year compression in operating margins from 10.61% to 3.45% highlights cyclical headwinds and typical refining sector volatility.",
+        "core_thesis": "HF Sinclair Corp operates as an independent petroleum refiner and energy company that screens exceptionally cheap due to strong trailing earnings and massive free cash flow generation. The business trades at low multiples such as a 2.61 EV/EBITDA and a 21.31% FCF yield, heavily supported by robust refining margins and crude discounts.",
         "bull_case": [
-          "Robust trailing free cash flow of $3,271,000,000 against a market cap of $15,346,288,259",
-          "Conservative balance sheet featuring total debt of $2,774,000,000 and cash and short-term investments of $3,333,000,000",
-          "Consistent share repurchases and shareholder return profile supported by strong liquidity and a current ratio of 2.27"
+          "High free cash flow yield of 21.31% providing substantial capital return potential via share buybacks and dividends",
+          "Strong balance sheet featuring $3,333,000,000 in cash and short-term investments against total long-term debt of $2,774,000,000",
+          "Consistent reduction in diluted shares outstanding, showing a 3-year change of -0.0795"
         ],
         "bear_case": [
-          "Multi-year operating margin compression reflecting volatile refining cycles and product crack spreads",
-          "Ongoing regulatory and legal exposure related to EPA small refinery exemption petitions and Renewable Fuel Standard compliance",
-          "Cyclical vulnerability to tight product markets, crude oil discounts, and shifting downstream energy demand"
+          "Operating margins have contracted significantly from 0.1061 three years ago to 0.0345 in the latest fiscal year",
+          "Cyclical industry exposure subject to volatile refining cracks, product markets, and crude differentials",
+          "Ongoing regulatory and legal proceedings involving EPA small refinery exemption (SRE) petitions and consolidated challenges in the DC Circuit"
         ],
         "watch_items": [
-          "Refining crack spreads",
-          "EPA small refinery exemptions",
-          "Free cash flow conversion",
-          "Operating margin trends"
+          "Refining margin cracks",
+          "EPA SRE petition rulings",
+          "Operating margin trends",
+          "Share buyback pacing"
         ]
       }
     },
@@ -150,8 +150,8 @@
         "shares_outstanding": 54492897,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-30",
         "market_cap": 950901094,
-        "yahoo_market_cap": 950901094,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 956350301,
+        "mcap_gap_vs_yahoo": -0.0057,
         "enterprise_value": 906061094,
         "pe_trailing": 7.81,
         "pb": 1.42,
@@ -194,28 +194,28 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001345016.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/YELP",
         "stockanalysis_url": "https://stockanalysis.com/stocks/yelp/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
         "value_trap_risk": "Medium",
-        "value_trap_justification": "While current valuation multiples (P/E of 7.81 and EV/EBITDA of 3.88) and robust free cash flow make the stock look exceptionally cheap, secular threats from AI search integration and Google's local dominance present persistent structural headwinds.",
-        "core_thesis": "Yelp Inc. operates a prominent local review and advertising platform that screens cheaply due to low earnings multiples and strong free cash flow generation. The business features solid balance sheet health with a low debt-to-equity ratio and consistent revenue expansion, but faces long-term competitive threats from major general search engines.",
+        "value_trap_justification": "Despite stellar headline valuation metrics like a 7.81 trailing P/E and 3.88 EV/EBITDA, Yelp faces ongoing secular threats from AI search engines and dominant players like Google, which could erode its core local advertising moat over time.",
+        "core_thesis": "Yelp Inc. operates a prominent local review and advertising platform that screens extraordinarily cheap on a trailing basis, trading at an EV/EBITDA of 3.88 and a 27.66% FCF yield. While operating margins have expanded nicely over the past three years to 12.6%, the company faces secular competitive threats from major search and AI platforms.",
         "bull_case": [
-          "Exceptional free cash flow generation with a TTM FCF of $263,034,000 and a 27.66% FCF yield.",
-          "Conservative capital structure supported by low debt levels and a current ratio of 1.76.",
-          "Active share reduction history, indicated by an 11.32% decrease in diluted shares over a three-year period."
+          "Exceptional free cash flow generation with TTM FCF of $263,034,000 supporting a massive FCF yield of 27.66%",
+          "Clean balance sheet with total debt of $75,000,000 offset by $119,840,000 in cash and short-term investments",
+          "Active share repurchases reflected in a 3-year diluted shares reduction of 11.32%"
         ],
         "bear_case": [
-          "Secular risk from general search engine giants and evolving AI-driven search models capturing local advertising dollars.",
-          "Pending antitrust litigation against Google LLC won't reach trial until September 2028, offering no near-term financial resolution.",
-          "Potential risks tied to newly acquired goodwill and intangible assets following business combinations."
+          "Intense competitive pressures and secular risks from Alphabet and evolving AI search alternatives impacting advertiser acquisition",
+          "Pending federal antitrust litigation against Google LLC scheduled for trial in September 2028 with uncertain ultimate outcomes",
+          "Substantial goodwill and intangible asset expansion following acquisitions, posing potential future impairment risks"
         ],
         "watch_items": [
           "Google antitrust lawsuit progress",
-          "Free cash flow conversion rates",
-          "Local advertising revenue growth",
-          "Goodwill impairment assessments"
+          "Free cash flow conversion trends",
+          "Advertiser count and retention",
+          "Goodwill and intangible asset performance"
         ]
       }
     },
@@ -237,8 +237,8 @@
         "shares_outstanding": 61980422,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-30",
         "market_cap": 1711899308,
-        "yahoo_market_cap": 1711899308,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 1712828976,
+        "mcap_gap_vs_yahoo": -0.0005,
         "enterprise_value": 935347308,
         "pe_trailing": 9.42,
         "pb": 1.64,
@@ -281,28 +281,27 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046568.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/PRDO",
         "stockanalysis_url": "https://stockanalysis.com/stocks/prdo/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
-        "value_trap_risk": "Medium",
-        "value_trap_justification": "While Perdoceo exhibits exceptionally strong quantitative metrics like zero debt, massive cash balances, and a low EV/EBITDA multiple, the for-profit education sector perpetually faces secular regulatory and legislative headwinds that can depress valuation multiples.",
-        "core_thesis": "Perdoceo Education Corp operates post-secondary academic programs through institutions like American InterContinental University and Colorado Technical University, generating strong free cash flow. The company screens cheap with an EV/EBITDA of 3.7 and FCF yield of 14.97% due to sector-wide regulatory skepticism surrounding for-profit higher education.",
+        "value_trap_risk": "Low",
+        "value_trap_justification": "Perdoceo trades at extremely conservative valuation multiples backed by a fortress balance sheet with massive net cash and verified high free cash flow conversion, eliminating typical debt-laden value trap characteristics.",
+        "core_thesis": "Perdoceo Education Corp operates academic institutions providing post-secondary education through online and campus-based programs. The company screens exceptionally cheap due to a massive net cash position, a trailing P/E of 9.42, and an EV/EBITDA of 3.7 while generating robust free cash flow.",
         "bull_case": [
-          "Primes a pristine balance sheet featuring zero total debt and $776,552,000 in cash and short-term investments.",
-          "Delivers exceptional free cash flow generation, posting $256,190,000 in TTM FCF and an attractive 14.97% FCF yield.",
-          "Shows shareholder-friendly capital allocation, highlighted by a recently authorized $100.0 million stock repurchase program and growing annual dividends."
+          "Substantial balance-sheet strength with zero total debt and $776,552,000 in cash and short-term investments.",
+          "Exceptional FCF yield of 14.97% supported by $256,190,000 in TTM free cash flow and minimal capital expenditures.",
+          "Active shareholder-friendly capital allocation including an expanding annual dividend and a $100.0 million stock repurchase program authorized in January 2026."
         ],
         "bear_case": [
-          "Faces structural and regulatory headwinds inherent to the for-profit education sector, including evolving Department of Education rules.",
-          "Carries regulatory compliance risks regarding student recruitment, gainful employment metrics, and accreditation standards.",
-          "Subject to potential enrollment volatility and cyclical shifts in adult education demand."
+          "Secular and regulatory pressures facing the for-profit education sector, including compliance and accreditation risks.",
+          "Potential volatility in student enrollment trends and growing competition from traditional and online academic alternatives.",
+          "Dependence on regulatory approval for continued Title IV federal student financial aid participation."
         ],
         "watch_items": [
-          "Department of Education Regulations",
-          "Enrollment Trends and Retention",
-          "Share Repurchase Execution",
-          "Accreditation Status Updates"
+          "Regulatory and Title IV changes",
+          "Enrollment and student retention trends",
+          "Share repurchase execution pace"
         ]
       }
     },
@@ -324,8 +323,8 @@
         "shares_outstanding": 102801615,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-12-02",
         "market_cap": 10060166107,
-        "yahoo_market_cap": 10560814053,
-        "mcap_gap_vs_yahoo": -0.0474,
+        "yahoo_market_cap": 10608298050,
+        "mcap_gap_vs_yahoo": -0.0517,
         "enterprise_value": 8900294107,
         "pe_trailing": 7.72,
         "pb": 2.13,
@@ -368,27 +367,26 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/LULU",
         "stockanalysis_url": "https://stockanalysis.com/stocks/lulu/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
         "value_trap_risk": "Medium",
-        "value_trap_justification": "While the quantitative valuation metrics (P/E of 7.72 and EV/EBITDA of 3.76) look remarkably cheap and the balance sheet is debt-free, results include multi-million dollar IEEPA tariff refunds that artificially boost profitability alongside ongoing securities litigation.",
-        "core_thesis": "Lululemon Athletica Inc. designs, distributes, and retails athletic apparel, footwear, and accessories, boasting strong historical revenue growth and an asset-light, debt-free balance sheet. The stock screens exceptionally cheap on trailing earnings and FCF yield due to a sharp sell-off, prompting heavy investor scrutiny over slowing domestic growth and margin headwinds.",
+        "value_trap_justification": "While headline valuation multiples like a 7.72 P/E and 3.76 EV/EBITDA look exceptionally cheap, earnings are partially boosted by non-recurring IEEPA tariff refunds ($219.9 million YTD), creating a risk that normalized profitability is lower than current trailing figures suggest.",
+        "core_thesis": "Lululemon Athletica Inc. designs, distributes, and retails athletic apparel and accessories under the lululemon brand, boasting robust historical growth, high ROE of 0.2826, and pristine balance-sheet debt of 0.0. The stock appears deeply discounted due to recent negative sentiment, trading at an attractive trailing P/E of 7.72 and EV/EBITDA of 3.76.",
         "bull_case": [
-          "Clean balance sheet featuring zero total debt and a robust current ratio of 2.09, paired with strong TTM free cash flow of $1,305,413,000.",
-          "Proven long-term historical expansion with a 5-year revenue CAGR of 0.1542 and high return on equity of 0.2826.",
-          "Compelling valuation multiples including a trailing P/E of 7.72, EV/EBITDA of 3.76, and a FCF yield of 0.1298."
+          "Priscilla balance sheet with zero total debt and $1,159,872,000 in cash and short-term investments.",
+          "Strong free cash flow generation, featuring a ttm_fcf of $1,305,413,000 and an FCF yield of 0.1298.",
+          "Solid historical revenue growth with a 5-year revenue CAGR of 0.1542 and consistent gross margin expansion from 0.5539 to 0.566."
         ],
         "bear_case": [
-          "Ongoing purported securities class action (Patel v. Lululemon Athletica Inc., et al.) creating inherent legal uncertainty.",
-          "Earnings supported by unusual items, including $85.5 million and $219.9 million in International Emergency Economic Powers Act (IEEPA) tariff refunds recognized in the third quarter and first three quarters of 2026, respectively.",
-          "Concerns regarding slowing growth in key regions like China and broader sentiment headwinds leading to compression in market valuation."
+          "Earnings are flattered by $85.5 million and $219.9 million in International Emergency Economic Powers Act (IEEPA) tariff refunds during Q3 2026 and the first three quarters of 2026, respectively.",
+          "Ongoing legal overhang including a purported securities class action filed in August 2024 (Patel v. Lululemon Athletica Inc., et al.).",
+          "Institutional outflow signals, highlighted by exits such as GreensKeeper Asset Management in late December 2026."
         ],
         "watch_items": [
           "Tariff refund sustainability",
-          "Securities class action developments",
-          "China and international growth",
+          "Securities class action progress",
           "Gross margin trends"
         ]
       }
@@ -411,8 +409,8 @@
         "shares_outstanding": 518484224,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-29",
         "market_cap": 77492655600,
-        "yahoo_market_cap": 77492655600,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 77414878220,
+        "mcap_gap_vs_yahoo": 0.001,
         "enterprise_value": 79667655600,
         "pe_trailing": 9.47,
         "pb": 2.34,
@@ -455,27 +453,28 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000821189.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/EOG",
         "stockanalysis_url": "https://stockanalysis.com/stocks/eog/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
         "value_trap_risk": "Medium",
-        "value_trap_justification": "While EOG generates pristine cash flows and boasts low leverage, multi-year operating margin compression and historical dividend cuts keep it from being a clear-cut value opportunity.",
-        "core_thesis": "EOG Resources is a premier independent crude oil and natural gas producer operating top-tier assets in major North American basins, screening cheap with a P/E of 9.47 and a 17.46% FCF yield due to cyclical commodity price discounting. Despite robust free cash flow and a conservative balance sheet, multi-year operating margin compression and volatile dividend history present ongoing risks.",
+        "value_trap_justification": "While fundamentals and cash generation are exceptionally strong, operating margins have compressed significantly over a multi-year period, and the energy sector faces structural headwinds from fluctuating oil prices and cyclical peak earnings.",
+        "core_thesis": "EOG Resources Inc. is a major crude petroleum and natural gas exploration and production company exhibiting robust profitability and strong free cash flow generation. The company screens cheap on a trailing P/E of 9.47 and EV/EBITDA of 5.1 due to broader sector concerns regarding commodity price volatility.",
         "bull_case": [
-          "Exceptional FCF yield of 17.46% backed by $13.53 billion in TTM free cash flow and minimal capital intensity.",
-          "Strong balance sheet featuring a low debt-to-equity ratio of 0.2393 and $5.75 billion in cash and short-term investments.",
-          "Disciplined share repurchases reflected in a 3-year diluted shares reduction of 6.98%."
+          "High free cash flow yield of 0.1746 backed by $13,530,000,000 in TTM FCF.",
+          "Conservative balance sheet with a low debt-to-equity ratio of 0.2393 and substantial liquidity.",
+          "Disciplined share repurchases reflected in a 3-year diluted shares change of -0.0698."
         ],
         "bear_case": [
-          "Operating margin compression from 0.3878 three years ago down to 0.2821 in the latest fiscal year.",
-          "Historical dividend volatility, including a confirmed dividend cut between 2023 and 2025.",
-          "Cyclical vulnerability to commodity price fluctuations and uncertain crude price risks for 2027."
+          "Exposure to cyclical commodity price swings and uncertain oil price trends for 2027.",
+          "Multi-year operating margin compression, with operating margin dropping from 0.3878 three years ago to 0.2821.",
+          "Historical dividend volatility, including a dividend cut indicated by annual per-share data."
         ],
         "watch_items": [
-          "Crude price realizations",
-          "Operating margin trends",
-          "Capital return discipline"
+          "Crude oil price trends",
+          "Operating margin trajectory",
+          "Free cash flow conversion",
+          "Capital allocation policy"
         ]
       }
     },
@@ -497,8 +496,8 @@
         "shares_outstanding": 42048853,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-16",
         "market_cap": 3288220176,
-        "yahoo_market_cap": 3288220176,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 3286117926,
+        "mcap_gap_vs_yahoo": 0.0006,
         "enterprise_value": 2917476176,
         "pe_trailing": 9.84,
         "pb": 1.97,
@@ -541,26 +540,26 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001157408.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/LRN",
         "stockanalysis_url": "https://stockanalysis.com/stocks/lrn/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
         "value_trap_risk": "Low",
-        "value_trap_justification": "The low value-trap risk is justified by steady top-line growth (revenue CAGR of 10.54%), substantial operating margin improvement from 9.01% to 17.90% over three years, minimal capex requirements, and high cash generation uncompromised by material one-off gains.",
-        "core_thesis": "Stride, Inc. provides technology-based education services, primarily online and virtual public school programs for students in kindergarten through 12th grade. The company screens cheaply at a trailing P/E of 9.84x and an EV/EBITDA of 4.88x due to robust multi-year revenue and operating margin expansion supported by strong enrollment trends in alternative education.",
+        "value_trap_justification": "The low value-trap risk rating is supported by robust, growing net income ($338,192,000 for fiscal year 2026), minimal capex requirements leading to nearly 1:1 conversion of net income to free cash flow, and a strong net cash position.",
+        "core_thesis": "Stride, Inc. provides technology-based education services and online curriculum primarily for students in kindergarten through 12th grade. The company screens cheap with an EV/EBITDA of 4.88 and a trailing P/E of 9.84, supported by consistent revenue growth and strong free cash flow conversion. However, it faces structural market questions regarding potential long-term gross margin pressures and enrollment dynamics.",
         "bull_case": [
-          "Exceptional free cash flow conversion with TTM FCF of $504.5 million and an FCF yield of 15.34%.",
-          "Strong balance sheet featuring $789.2 million in cash and short-term investments against $418.4 million in total debt.",
-          "Active capital allocation via a $500 million share repurchase program extended through October 2027, with $311.3 million remaining available."
+          "Exceptional free cash flow generation with $504,522,000 in TTM FCF and an attractive 15.34% FCF yield.",
+          "Solid balance sheet featuring $789,175,000 in cash and short-term investments against total debt of $418,431,000.",
+          "Active capital allocation support via an authorized stock repurchase program with approximately $311.3 million remaining available as of September 30, 2026."
         ],
         "bear_case": [
-          "Secular and competitive pressures highlighted by mixed gross margin trends despite improved operating efficiency.",
-          "Potential regulatory and legislative changes impacting charter schools, virtual schooling frameworks, and public funding allocations.",
-          "Dilution risk stemming from a 10.78% increase in diluted shares over a 3-year period."
+          "Potential headwinds from declining gross margins offset by SG&A cuts as highlighted in recent market analysis.",
+          "Secular dependence on public education funding policies, state legislative caps, and charter school regulations.",
+          "Dilution risk indicated by a 10.78% increase in diluted shares over the trailing 3-year period."
         ],
         "watch_items": [
-          "Virtual school enrollment trends",
-          "State educational funding legislation",
+          "Gross margin trajectory",
+          "Enrollment and funding trends",
           "Share repurchase execution"
         ]
       }
@@ -583,8 +582,8 @@
         "shares_outstanding": 146284911,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-02",
         "market_cap": 16098654902,
-        "yahoo_market_cap": 16098654902,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 16127911438,
+        "mcap_gap_vs_yahoo": -0.0018,
         "enterprise_value": 16495654902,
         "pe_trailing": 7.38,
         "pb": 2.81,
@@ -627,28 +626,27 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001324404.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/CF",
         "stockanalysis_url": "https://stockanalysis.com/stocks/cf/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
         "value_trap_risk": "Medium",
-        "value_trap_justification": "While current valuation multiples (EV/EBITDA of 3.92x, P/E of 7.38x) appear deeply discounted, they coincide with cyclical earnings peaks inflated by geopolitical supply shocks and high historical nitrogen pricing that may face reversion.",
-        "core_thesis": "CF Industries Holdings, Inc. is a leading global producer of agricultural fertilizers, primarily nitrogen-based products, trading cheaply due to cyclical earnings peaks and geopolitical tailwinds. Despite robust TTM free cash flow and a low EV/EBITDA of 3.92x, the company faces inherent commodity price volatility and structural margin compression relative to multi-year highs.",
+        "value_trap_justification": "While current earnings and free cash flow yields are exceptionally high at an EV/EBITDA of 3.92x, multi-year margin compression from 2022 peaks and active antitrust litigation warrant a medium value-trap risk rating due to inherent commodity cyclicality.",
+        "core_thesis": "CF Industries Holdings, Inc. is a leading global producer of agricultural nitrogen products that screens cheaply due to robust commodity pricing driven by natural gas cost differentials and geopolitical supply shocks. The company boasts exceptional profitability metrics including a 12.93% FCF yield, a TTM net income of $2,182,000,000, and an EV/EBITDA of 3.92x, alongside an aggressive 3-year diluted share reduction of 20.57%.",
         "bull_case": [
-          "Strong trailing free cash flow generation of $2,081 million supporting an attractive FCF yield of 12.93%.",
-          "Favorable North American cost advantages driven by access to cheap domestic natural gas feedstock.",
-          "Aggressive share repurchases reflected in a 20.57% reduction in diluted shares over a 3-year period."
+          "Benefiting structurally from cheap domestic natural gas feedstocks compared to higher-cost European and Asian producers.",
+          "Strong capital allocation track record supported by robust TTM free cash flow of $2,081,000,000 and consistent share repurchases.",
+          "Strategic tailwinds from geopolitical events like Strait of Hormuz supply disruptions and supportive domestic agricultural legislation."
         ],
         "bear_case": [
-          "Multi-year gross and operating margin compression, with operating margins falling from 48.25% three years ago to 32.47% in the latest fiscal year.",
-          "Pending antitrust litigation involving putative class-action complaints alleging conspiracies to restrain trade under the Sherman Act.",
-          "Vulnerability to cyclical commodity pricing spikes driven by temporary geopolitical disruptions, such as the Strait of Hormuz closure."
+          "High cyclicality of nitrogen fertilizer pricing leading to multi-year gross and operating margin compression from peak 2022 levels.",
+          "Pending antitrust litigation involving putative class-action complaints alleging NPK fertilizer price-fixing conspiracies under the Sherman Act.",
+          "Vulnerability to volatile global energy costs and fluctuating nitrogen demand driven by farmer purchasing behavior and crop pricing."
         ],
         "watch_items": [
-          "Natural gas feedstock prices",
+          "Natural gas feedstock pricing",
           "Antitrust litigation developments",
-          "Nitrogen fertilizer pricing trends",
-          "Free cash flow conversion rates"
+          "Nitrogen product pricing trends"
         ]
       }
     },
@@ -670,8 +668,8 @@
         "shares_outstanding": 205326516,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-23",
         "market_cap": 4042879210,
-        "yahoo_market_cap": 4042879210,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 4049038755,
+        "mcap_gap_vs_yahoo": -0.0015,
         "enterprise_value": 3897209465,
         "pe_trailing": 10.19,
         "pb": 1.63,
@@ -714,27 +712,27 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000355811.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/GNTX",
         "stockanalysis_url": "https://stockanalysis.com/stocks/gntx/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
         "value_trap_risk": "Low",
-        "value_trap_justification": "Gentex demonstrates consistent revenue growth, strong gross and operating margins, zero debt, and sustained positive free cash flow without relying on dubious accounting gains or excessive share dilution.",
-        "core_thesis": "Gentex Corporation designs and manufactures auto-dimming rearview mirrors, electronics, and automotive lighting for global original equipment manufacturers. The company features a pristine debt-free balance sheet, robust operating cash flows, and high free cash flow yields, yet trades at a modest trailing P/E of 10.19 and EV/EBITDA of 6.47.",
+        "value_trap_justification": "Gentex maintains a debt-free balance sheet, strong double-digit free cash flow yields, and steady top-line growth with no history of dividend cuts, confirming it is not a classic structural value trap.",
+        "core_thesis": "Gentex Corporation designs and manufactures digital vision, auto-dimming rearview mirrors, and electronics for the global automotive industry, trading at an attractive valuation with zero debt. The company screens cheap due to automotive supplier cyclicality and broader sector sentiment, despite maintaining a pristine balance sheet and solid FCF generation.",
         "bull_case": [
-          "Prudent capital allocation with zero long-term debt, a strong current ratio of 2.92, and continuous share repurchase execution reducing diluted shares.",
-          "Strategic expansion into a $2B electronics opportunity beyond traditional auto mirrors, including acquisitions like VOXX.",
-          "Exceptional cash flow generation supported by a TTM free cash flow of $449,386,021, providing an 11.12% FCF yield."
+          "Prerequisite net cash balance sheet with total debt at $0 and strong current ratio of 2.92",
+          "High free cash flow yield of 11.12% supported by $449 million in TTM FCF and consistent share buybacks",
+          "Strategic expansion into a $2 billion electronics opportunity beyond standard auto mirrors, including the VOXX acquisition"
         ],
         "bear_case": [
-          "Exposure to automotive industry cyclicality and macroeconomic headwinds affecting light vehicle production volumes.",
-          "Potential supply chain volatility, tariff impacts under IEEPA, and integration risks from recent acquisitions increasing operating expenses.",
-          "Heavy reliance on major global automotive manufacturers for revenue generation."
+          "Exposure to automotive production volume cycles and potential supply chain or tariff headwinds (such as IEEPA tariff refund dynamics)",
+          "Modest operating margin compression over the multi-year cycle from 19.28% three years ago to 18.7% in the latest fiscal year",
+          "Risk of slowing global EV adoption rates and regulatory or geopolitical pressures impacting auto suppliers"
         ],
         "watch_items": [
-          "Automotive production volumes",
-          "Tariff reimbursements and IEEPA updates",
-          "VOXX acquisition integration costs"
+          "Automotive production schedules",
+          "VOXX integration expenses",
+          "Tariff and IEEPA updates"
         ]
       }
     },
@@ -756,8 +754,8 @@
         "shares_outstanding": 167672967,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-30",
         "market_cap": 3170695780,
-        "yahoo_market_cap": 3170695780,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 3205068726,
+        "mcap_gap_vs_yahoo": -0.0107,
         "enterprise_value": 3157550780,
         "pe_trailing": 9.89,
         "pb": 1.76,
@@ -800,27 +798,28 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000919012.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/AEO",
         "stockanalysis_url": "https://stockanalysis.com/stocks/aeo/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
-        "value_trap_risk": "Low",
-        "value_trap_justification": "The company maintains a clean balance sheet with minimal debt, consistent positive earnings, and substantial free cash flow generation without relying on one-off gains.",
-        "core_thesis": "American Eagle Outfitters operates specialty family clothing and denim-focused retail stores that generate solid free cash flow. The stock screens cheaply on an EV/EBITDA and price-to-earnings basis due to historical margin volatility and cyclical retail headwinds.",
+        "value_trap_risk": "Medium",
+        "value_trap_justification": "While valuation multiples are low and FCF is robust, the presence of multi-year operating margin compression and cyclical retail risks keep value trap risk at a medium level.",
+        "core_thesis": "American Eagle Outfitters is a specialty apparel retailer focusing on denim and casual wear that screens cheaply due to low EV/EBITDA and high free cash flow yield. The business demonstrates a solid balance sheet with strong liquidity and low net debt, generating steady top-line growth over a multi-year horizon.",
         "bull_case": [
-          "Strong free cash flow yield of 9.14% backed by positive TTM cash flow from operations of $547.6M.",
-          "Robust balance sheet with low total debt of $66.5M and a current ratio of 1.6.",
-          "Shareholder-friendly capital allocation evidenced by a 14.17% reduction in diluted shares over 3 years and steady dividend payments."
+          "Attractive valuation metrics including an EV/EBITDA of 4.85 and a FCF yield of 9.14%",
+          "Strong balance sheet characterized by low long-term debt and a debt-to-equity ratio of 0.0368",
+          "Positive historical share repurchases reflected in a 3-year diluted shares change of -0.1417"
         ],
         "bear_case": [
-          "Modest historical revenue CAGR of 2.58% over five years indicating limited top-line growth potential.",
-          "Operating margin compression from 4.95% three years ago to 4.08% in the latest fiscal year.",
-          "Vulnerability to discretionary retail spending shifts, fashion trend missteps, and promotional pressures in mall apparel."
+          "Modest operating margin compression with the operating margin at 4.08% compared to 4.95% three years ago",
+          "Vulnerability to discretionary retail cycles, shifting apparel trends, and intense competition in family clothing stores",
+          "Potential risks associated with ongoing consumer privacy, trademark, and importation legal matters incidental to retail operations"
         ],
         "watch_items": [
-          "Gross margin trends",
-          "Denim inventory turns",
-          "Mall traffic volume"
+          "Operating margin trends",
+          "Denim product demand",
+          "Inventory and promotional levels",
+          "Free cash flow conversion"
         ]
       }
     },
@@ -842,8 +841,8 @@
         "shares_outstanding": 61348327,
         "shares_source": "Yahoo Finance sharesOutstanding (SEC dei N/A)",
         "market_cap": 1318989030,
-        "yahoo_market_cap": 1318989030,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 1320522715,
+        "mcap_gap_vs_yahoo": -0.0012,
         "enterprise_value": 1543881030,
         "pe_trailing": 7.95,
         "pb": 1.11,
@@ -886,26 +885,26 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000876523.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/EZPW",
         "stockanalysis_url": "https://stockanalysis.com/stocks/ezpw/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       },
       "analysis": {
-        "value_trap_risk": "Low",
-        "value_trap_justification": "The low value-trap risk is justified by steady multi-year revenue expansion, expanding operating margins from 0.0878 to 0.1414, absence of material non-operating one-off earnings inflation, and consistent high-quality free cash flow generation.",
-        "core_thesis": "EZCORP INC operates as a provider of pawn loans and specialty financial services, trading cheaply at a trailing P/E of 7.95 and EV/EBITDA of 5.55 despite consistent multi-year revenue growth. The business exhibits solid fundamental profitability with a TTM net income of 165,909,000 and strong free cash flow yield of 10.67%.",
+        "value_trap_risk": "Medium",
+        "value_trap_justification": "While earnings and free cash flow metrics look exceptionally cheap on a trailing basis, recent market pullbacks, upcoming debt redemptions, and dual-class governance risks temper the headline valuation appeal.",
+        "core_thesis": "EZCORP Inc. provides pawn loans and buys and sells merchandise, operating primarily in the US and Latin America. The business screens cheaply with a trailing P/E of 7.95 and EV/EBITDA of 5.55, driven by strong recent revenue and earnings growth. However, mixed fundamental signals and upcoming note redemptions create investor hesitation.",
         "bull_case": [
-          "Robust FCF generation with TTM free cash flow at 140,760,000 and an attractive FCF yield of 10.67%.",
-          "Strong historical revenue growth reflecting a 5-year revenue CAGR of 17.59% and expanding operating margins from 8.78% 3 years ago to 14.14% in the latest fiscal year.",
-          "Healthy balance sheet characteristics including a current ratio of 4.54 and cash and short-term investments of 295,116,000."
+          "Strong free cash flow generation with an FCF yield of 0.1067 and TTM FCF of $140,760,000.",
+          "Consistent top-line expansion, highlighted by a 5-year revenue CAGR of 0.1759 and TTM revenue reaching $1,694,710,000.",
+          "Robust operating margin expansion, moving from 0.0878 three years ago to 0.1414 in the latest fiscal year."
         ],
         "bear_case": [
-          "Recent negative sentiment and underperformance, highlighted by the stock trading down 9.5% since its latest earnings report and designations as a Zacks Bear of the Day.",
-          "Potential overhang from debt and note redemptions as noted by market commentary suggesting the stock could be fully priced.",
-          "Dual-class governance structure featuring Class A Non-Voting Common Stock and Class B Voting Common Stock held by a single stockholder."
+          "Cyclical vulnerability tied to consumer credit demand and pawn collateral values.",
+          "Potential capital allocation and liquidity headwinds as note redemption looms.",
+          "Dual-class share structure featuring Class B Voting Common Stock held by a single stockholder, creating governance concentration."
         ],
         "watch_items": [
-          "Note redemption developments",
-          "Pawn loan demand trends",
+          "Note redemption updates",
+          "Pawn loan balance trends",
           "Operating margin sustainability"
         ]
       }
@@ -930,8 +929,8 @@
         "shares_outstanding": 35586729,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-06",
         "market_cap": 4505279837,
-        "yahoo_market_cap": 4505279837,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 4404925272,
+        "mcap_gap_vs_yahoo": 0.0228,
         "enterprise_value": 5044626837,
         "pe_trailing": 12.06,
         "pb": 2.36,
@@ -974,7 +973,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001289308.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/ENS",
         "stockanalysis_url": "https://stockanalysis.com/stocks/ens/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -996,8 +995,8 @@
         "shares_outstanding": 33102280,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-02",
         "market_cap": 1581626898,
-        "yahoo_market_cap": 1581626898,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 1588247379,
+        "mcap_gap_vs_yahoo": -0.0042,
         "enterprise_value": 1042165898,
         "pe_trailing": 2.56,
         "pb": 0.74,
@@ -1040,7 +1039,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001084048.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/ZD",
         "stockanalysis_url": "https://stockanalysis.com/stocks/zd/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1062,8 +1061,8 @@
         "shares_outstanding": 20895599,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-02",
         "market_cap": 878868923,
-        "yahoo_market_cap": 878868923,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 863197223,
+        "mcap_gap_vs_yahoo": 0.0182,
         "enterprise_value": 1177884923,
         "pe_trailing": 13.1,
         "pb": 1.68,
@@ -1106,7 +1105,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006845.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/APOG",
         "stockanalysis_url": "https://stockanalysis.com/stocks/apog/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1128,8 +1127,8 @@
         "shares_outstanding": 42652154,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-30",
         "market_cap": 1261650712,
-        "yahoo_market_cap": 1261650712,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 1249281630,
+        "mcap_gap_vs_yahoo": 0.0099,
         "enterprise_value": 1644018712,
         "pe_trailing": 12.75,
         "pb": 1.55,
@@ -1172,7 +1171,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297184.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/AMPH",
         "stockanalysis_url": "https://stockanalysis.com/stocks/amph/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1194,8 +1193,8 @@
         "shares_outstanding": 447030425,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-23",
         "market_cap": 27277796738,
-        "yahoo_market_cap": 27277796738,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 27505781505,
+        "mcap_gap_vs_yahoo": -0.0083,
         "enterprise_value": 27277796738,
         "pe_trailing": 10.6,
         "pb": 1.85,
@@ -1238,7 +1237,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058290.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/CTSH",
         "stockanalysis_url": "https://stockanalysis.com/stocks/ctsh/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1260,8 +1259,8 @@
         "shares_outstanding": 35959682,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-23",
         "market_cap": 2534797907,
-        "yahoo_market_cap": 2534797907,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 2518616160,
+        "mcap_gap_vs_yahoo": 0.0064,
         "enterprise_value": 3191797907,
         "pe_trailing": 13.41,
         "pb": 1.66,
@@ -1304,7 +1303,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001968915.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/PHIN",
         "stockanalysis_url": "https://stockanalysis.com/stocks/phin/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1326,8 +1325,8 @@
         "shares_outstanding": 57800460,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-05",
         "market_cap": 1573906499,
-        "yahoo_market_cap": 1573906499,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 1559745448,
+        "mcap_gap_vs_yahoo": 0.0091,
         "enterprise_value": 1623042499,
         "pe_trailing": 11.35,
         "pb": 2.21,
@@ -1370,7 +1369,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000715787.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/TILE",
         "stockanalysis_url": "https://stockanalysis.com/stocks/tile/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1392,8 +1391,8 @@
         "shares_outstanding": 62287538,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-04",
         "market_cap": 5301915406,
-        "yahoo_market_cap": 5301915406,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 5369808594,
+        "mcap_gap_vs_yahoo": -0.0126,
         "enterprise_value": 6087915406,
         "pe_trailing": 9.42,
         "pb": 1.16,
@@ -1436,7 +1435,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046257.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/INGR",
         "stockanalysis_url": "https://stockanalysis.com/stocks/ingr/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1458,8 +1457,8 @@
         "shares_outstanding": 49862052,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-11-02",
         "market_cap": 5259947759,
-        "yahoo_market_cap": 5259947759,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 5185653408,
+        "mcap_gap_vs_yahoo": 0.0143,
         "enterprise_value": 4539823759,
         "pe_trailing": 12.71,
         "pb": 2.4,
@@ -1502,7 +1501,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000772406.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/CRUS",
         "stockanalysis_url": "https://stockanalysis.com/stocks/crus/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1524,8 +1523,8 @@
         "shares_outstanding": 50368480,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-23",
         "market_cap": 3340941371,
-        "yahoo_market_cap": 3340941371,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 3302661218,
+        "mcap_gap_vs_yahoo": 0.0116,
         "enterprise_value": 3111362371,
         "pe_trailing": 13.99,
         "pb": 2.05,
@@ -1568,7 +1567,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050797.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/COLM",
         "stockanalysis_url": "https://stockanalysis.com/stocks/colm/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1590,8 +1589,8 @@
         "shares_outstanding": 827126342,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-10-16",
         "market_cap": 25889053874,
-        "yahoo_market_cap": 25889053874,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 25727764489,
+        "mcap_gap_vs_yahoo": 0.0063,
         "enterprise_value": 31118053874,
         "pe_trailing": 12.94,
         "pb": 2.33,
@@ -1634,7 +1633,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000045012.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/HAL",
         "stockanalysis_url": "https://stockanalysis.com/stocks/hal/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     },
@@ -1656,8 +1655,8 @@
         "shares_outstanding": 54595122,
         "shares_source": "dei:EntityCommonStockSharesOutstanding@2026-12-04",
         "market_cap": 3727208796,
-        "yahoo_market_cap": 3727208796,
-        "mcap_gap_vs_yahoo": 0.0,
+        "yahoo_market_cap": 3715743870,
+        "mcap_gap_vs_yahoo": 0.0031,
         "enterprise_value": 4183127796,
         "pe_trailing": 14.86,
         "pb": 1.64,
@@ -1700,7 +1699,7 @@
         "sec_companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056679.json",
         "yahoo_finance_url": "https://finance.yahoo.com/quote/KFY",
         "stockanalysis_url": "https://stockanalysis.com/stocks/kfy/",
-        "sec_data_asof": "2026-12-30",
+        "sec_data_asof": "2026-12-31",
         "price_asof": "2026-12-30"
       }
     }

@@ -1,5 +1,5 @@
 {
-  "run_timestamp": "2026-12-30T23:40:33",
+  "run_timestamp": "2026-12-31T20:46:53",
   "thresholds": {
     "MIN_MARKET_CAP": 500000000.0,
     "PE_MIN": 0.0,
@@ -18,7 +18,7 @@
   "nyse_nasdaq_listings": 7536,
   "unique_companies_nyse_nasdaq": 5992,
   "companies_with_common_ticker": 5973,
-  "sec_facts_asof": "2026-12-30",
+  "sec_facts_asof": "2026-12-31",
   "exclusions": {
     "insurance carrier": 96,
     "bank/thrift": 300,
